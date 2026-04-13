@@ -10,6 +10,7 @@
                                                                    owl:versionIRI <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> ;
                                                                    <http://purl.org/dc/terms/created> "2026-04-13"^^xsd:date ;
                                                                    <http://purl.org/dc/terms/creator> "angel.sandoval" ;
+                                                                   <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^xsd:anyURI ;
                                                                    <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" ;
                                                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" ;
                                                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^xsd:anyURI ;
@@ -59,6 +60,10 @@
                                        <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
                                        rdfs:comment "Textual description of an incident, risk or FSCA."@en ;
                                        rdfs:label "description"@en .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/title
@@ -807,7 +812,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                              :Risk
                                                            )
                                              ] ;
-                                 rdfs:range xsd:string .
+                                 rdfs:range xsd:string ;
+                                 rdfs:comment "Textual description of an incident, risk or FSCA"@en ;
+                                 rdfs:label "Description"@en .
 
 
 ###  https://schema.org/email

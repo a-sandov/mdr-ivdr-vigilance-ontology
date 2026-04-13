@@ -2,6 +2,7 @@
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/created> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/creator> "angel.sandoval" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
@@ -48,6 +49,9 @@
 <http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#comment> "Textual description of an incident, risk or FSCA."@en .
 <http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -749,6 +753,8 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semantic
 _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#comment> "Textual description of an incident, risk or FSCA"@en .
+<https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#label> "Description"@en .
 # 
 # https://schema.org/email
 <https://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
