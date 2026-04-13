@@ -12,13 +12,11 @@
      xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:terms="http://purl.org/dc/terms/"
-     xmlns:schema="https://schema.org/"
-     xmlns:mdr-ivdr-vigilance-ontology="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
         <owl:versionIRI rdf:resource="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</terms:created>
         <terms:creator>angel.sandoval</terms:creator>
-        <terms:description>Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions.</terms:description>
         <terms:title>MDR-IVDR Vigilance Ontology</terms:title>
         <vann:preferredNamespacePrefix>mdrivdr</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#</vann:preferredNamespaceUri>
@@ -100,7 +98,12 @@
     <!-- http://purl.org/dc/terms/description -->
 
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <dc:creator>angel.sandoval</dc:creator>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
+        <rdfs:comment xml:lang="en">Textual description of an incident, risk or FSCA.</rdfs:comment>
+        <rdfs:label xml:lang="en">description</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
@@ -661,24 +664,6 @@
     
 
 
-    <!-- http://purl.org/dc/terms/description -->
-
-
-    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/description">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#FSCA"/>
-                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Incident"/>
-                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Risk"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-    </owl:DatatypeProperty>
-    
-
-
     <!-- http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate -->
 
 
@@ -1148,6 +1133,25 @@
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
         <rdfs:comment xml:lang="en">Unique Device Identifier - Device Identifier of the medical device.</rdfs:comment>
         <rdfs:label xml:lang="en">UDI-DI</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/description -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/description">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#FSCA"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Incident"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Risk"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
     
 
@@ -1724,6 +1728,15 @@
      -->
 
 
+    
+
+
+    <!-- http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology# -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
+        <schema:description>Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions.</schema:description>
+    </owl:NamedIndividual>
     
 
 
@@ -2860,9 +2873,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000001</eudamedFSCARef>
         <fscaId>FSCA-001</fscaId>
         <scope>All HeartMate 3 LVAD units implanted since 2020</scope>
+        <schema:description>Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-001 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-001</rdfs:label>
     </owl:NamedIndividual>
@@ -2882,9 +2895,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000002</eudamedFSCARef>
         <fscaId>FSCA-002</fscaId>
         <scope>Micra AV lots manufactured between 2022-09 and 2023-03</scope>
+        <schema:description>Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-002 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-002</rdfs:label>
     </owl:NamedIndividual>
@@ -2904,9 +2917,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000003</eudamedFSCARef>
         <fscaId>FSCA-003</fscaId>
         <scope>Portico THV sizes 23mm and 25mm from lots before 2023-11</scope>
+        <schema:description>Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-003 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-003</rdfs:label>
     </owl:NamedIndividual>
@@ -2925,9 +2938,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000004</eudamedFSCARef>
         <fscaId>FSCA-004</fscaId>
         <scope>All ACUITY X4 quadripolar LV leads</scope>
+        <schema:description>Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-004 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-004</rdfs:label>
     </owl:NamedIndividual>
@@ -2947,9 +2960,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000005</eudamedFSCARef>
         <fscaId>FSCA-005</fscaId>
         <scope>Persona Knee tibial inserts with lot numbers PN-2019-* to PN-2021-*</scope>
+        <schema:description>Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-005 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-005</rdfs:label>
     </owl:NamedIndividual>
@@ -2968,9 +2981,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000006</eudamedFSCARef>
         <fscaId>FSCA-006</fscaId>
         <scope>TRITON Total Hip ceramic-on-ceramic 28mm heads from lots TH-2020-* and TH-2021-*</scope>
+        <schema:description>Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt &gt;7 ppb or symptomatic ALTR. Replacement implants provided.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt &gt;7 ppb or symptomatic ALTR. Replacement implants provided.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-006 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-006</rdfs:label>
     </owl:NamedIndividual>
@@ -2990,9 +3003,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000007</eudamedFSCARef>
         <fscaId>FSCA-007</fscaId>
         <scope>All Viva CRT-D devices</scope>
+        <schema:description>Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-007 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-007</rdfs:label>
     </owl:NamedIndividual>
@@ -3012,9 +3025,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000008</eudamedFSCARef>
         <fscaId>FSCA-008</fscaId>
         <scope>ATERA ventilators with software version 2.1.3</scope>
+        <schema:description>Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-008 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-008</rdfs:label>
     </owl:NamedIndividual>
@@ -3034,9 +3047,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000009</eudamedFSCARef>
         <fscaId>FSCA-009</fscaId>
         <scope>All cobas e 801 immunoassay analysers</scope>
+        <schema:description>Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-009 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-009</rdfs:label>
     </owl:NamedIndividual>
@@ -3055,9 +3068,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000010</eudamedFSCARef>
         <fscaId>FSCA-010</fscaId>
         <scope>cobas SARS-CoV-2 RT-PCR reagent lot numbers CV-2024-0312 to CV-2024-0318</scope>
+        <schema:description>Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-010 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-010</rdfs:label>
     </owl:NamedIndividual>
@@ -3076,9 +3089,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000011</eudamedFSCARef>
         <fscaId>FSCA-011</fscaId>
         <scope>All OPTIGA CGM sensors from manufacturing site GE-SGP-2</scope>
+        <schema:description>Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings &lt;4.5 or &gt;13.9 mmol/L.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings &lt;4.5 or &gt;13.9 mmol/L.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-011 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-011</rdfs:label>
     </owl:NamedIndividual>
@@ -3098,9 +3111,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000012</eudamedFSCARef>
         <fscaId>FSCA-012</fscaId>
         <scope>Plum 360 infusion pumps with drug library version 4.2.1</scope>
+        <schema:description>Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-012 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-012</rdfs:label>
     </owl:NamedIndividual>
@@ -3119,9 +3132,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000013</eudamedFSCARef>
         <fscaId>FSCA-013</fscaId>
         <scope>All HeartMate 3 LVAD units with outflow graft lot OG-2022-*</scope>
+        <schema:description>Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-013 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-013</rdfs:label>
     </owl:NamedIndividual>
@@ -3141,9 +3154,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000014</eudamedFSCARef>
         <fscaId>FSCA-014</fscaId>
         <scope>All Iluvien intravitreal implants</scope>
+        <schema:description>Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-014 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-014</rdfs:label>
     </owl:NamedIndividual>
@@ -3162,9 +3175,9 @@
         <eudamedFSCARef>EU-FSCA-2024-000015</eudamedFSCARef>
         <fscaId>FSCA-015</fscaId>
         <scope>All 5008S hemodialysis machines with network connectivity module v2.x</scope>
+        <schema:description>Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities.</terms:description>
         <rdfs:comment xml:lang="en">FSCA instance for record FSCA-015 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">FSCA-015</rdfs:label>
     </owl:NamedIndividual>
@@ -3218,9 +3231,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">58</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-15</reportDate>
+        <schema:description>Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-001 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-001</rdfs:label>
     </owl:NamedIndividual>
@@ -3246,9 +3259,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">72</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-03</reportDate>
+        <schema:description>Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-002 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-002</rdfs:label>
     </owl:NamedIndividual>
@@ -3274,9 +3287,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">67</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-20</reportDate>
+        <schema:description>Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-003 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-003</rdfs:label>
     </owl:NamedIndividual>
@@ -3301,9 +3314,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">55</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-05</reportDate>
+        <schema:description>SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-004 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-004</rdfs:label>
     </owl:NamedIndividual>
@@ -3329,9 +3342,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">63</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-18</reportDate>
+        <schema:description>ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-005 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-005</rdfs:label>
     </owl:NamedIndividual>
@@ -3354,9 +3367,9 @@
         <incidentId>INC-006</incidentId>
         <outcome>Device malfunction - complete system failure</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-02</reportDate>
+        <schema:description>ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-006 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-006</rdfs:label>
     </owl:NamedIndividual>
@@ -3382,9 +3395,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">70</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-14</reportDate>
+        <schema:description>Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-007 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-007</rdfs:label>
     </owl:NamedIndividual>
@@ -3410,9 +3423,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">65</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-28</reportDate>
+        <schema:description>TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-008 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-008</rdfs:label>
     </owl:NamedIndividual>
@@ -3438,9 +3451,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">68</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-06</reportDate>
+        <schema:description>Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-009 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-009</rdfs:label>
     </owl:NamedIndividual>
@@ -3464,9 +3477,9 @@
         <incidentId>INC-010</incidentId>
         <outcome>Device malfunction - incorrect FiO2 delivery</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-20</reportDate>
+        <schema:description>ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-010 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-010</rdfs:label>
     </owl:NamedIndividual>
@@ -3490,9 +3503,9 @@
         <incidentId>INC-011</incidentId>
         <outcome>Diagnostic error - false positive TSH results</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-03</reportDate>
+        <schema:description>cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (&gt;10 mIU/L) in 12 euthyroid patients due to biotin interference.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (&gt;10 mIU/L) in 12 euthyroid patients due to biotin interference.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-011 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-011</rdfs:label>
     </owl:NamedIndividual>
@@ -3516,9 +3529,9 @@
         <incidentId>INC-012</incidentId>
         <outcome>Diagnostic error - false negative SARS-CoV-2</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-15</reportDate>
+        <schema:description>cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-012 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-012</rdfs:label>
     </owl:NamedIndividual>
@@ -3541,9 +3554,9 @@
         <incidentId>INC-013</incidentId>
         <outcome>Diagnostic error - false negative HIV</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-07-01</reportDate>
+        <schema:description>VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-013 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-013</rdfs:label>
     </owl:NamedIndividual>
@@ -3569,9 +3582,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">45</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-07-18</reportDate>
+        <schema:description>OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-014 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-014</rdfs:label>
     </owl:NamedIndividual>
@@ -3597,9 +3610,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">81</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-05</reportDate>
+        <schema:description>Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-015 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-015</rdfs:label>
     </owl:NamedIndividual>
@@ -3625,9 +3638,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">52</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-20</reportDate>
+        <schema:description>HeartMate 3 patient developed severe haemolysis (LDH &gt;2000 U/L) associated with outflow graft kinking confirmed by CT.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>HeartMate 3 patient developed severe haemolysis (LDH &gt;2000 U/L) associated with outflow graft kinking confirmed by CT.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-016 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-016</rdfs:label>
     </owl:NamedIndividual>
@@ -3653,9 +3666,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">54</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-02</reportDate>
+        <schema:description>Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-017 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-017</rdfs:label>
     </owl:NamedIndividual>
@@ -3679,9 +3692,9 @@
         <incidentId>INC-018</incidentId>
         <outcome>Cybersecurity incident - unauthorised access</outcome>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-15</reportDate>
+        <schema:description>5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-018 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-018</rdfs:label>
     </owl:NamedIndividual>
@@ -3706,9 +3719,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">71</patientAge>
         <patientSex>Male</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-01</reportDate>
+        <schema:description>Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-019 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-019</rdfs:label>
     </owl:NamedIndividual>
@@ -3733,9 +3746,9 @@
         <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#int">38</patientAge>
         <patientSex>Female</patientSex>
         <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-14</reportDate>
+        <schema:description>MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan.</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan.</terms:description>
         <rdfs:comment xml:lang="en">Incident instance for record INC-020 from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">INC-020</rdfs:label>
     </owl:NamedIndividual>
@@ -4110,9 +4123,9 @@
         <imdrfCode>A0101</imdrfCode>
         <riskId>RSK-001</riskId>
         <riskName>Device failure - electrical</riskName>
+        <schema:description>Complete loss of electrical function leading to device shutdown</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Complete loss of electrical function leading to device shutdown</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Device failure - electrical from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Device failure - electrical</rdfs:label>
     </owl:NamedIndividual>
@@ -4131,9 +4144,9 @@
         <imdrfCode>A0102</imdrfCode>
         <riskId>RSK-002</riskId>
         <riskName>Device failure - mechanical</riskName>
+        <schema:description>Structural failure of mechanical components under physiological load</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Structural failure of mechanical components under physiological load</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Device failure - mechanical from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Device failure - mechanical</rdfs:label>
     </owl:NamedIndividual>
@@ -4152,9 +4165,9 @@
         <imdrfCode>A0201</imdrfCode>
         <riskId>RSK-003</riskId>
         <riskName>Thrombosis - device-related</riskName>
+        <schema:description>Thrombus formation on device surface causing embolic events</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Thrombus formation on device surface causing embolic events</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Thrombosis - device-related from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Thrombosis - device-related</rdfs:label>
     </owl:NamedIndividual>
@@ -4173,9 +4186,9 @@
         <imdrfCode>A0202</imdrfCode>
         <riskId>RSK-004</riskId>
         <riskName>Hemolysis - pump-induced</riskName>
+        <schema:description>Mechanical destruction of red blood cells by pump mechanism</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Mechanical destruction of red blood cells by pump mechanism</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Hemolysis - pump-induced from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Hemolysis - pump-induced</rdfs:label>
     </owl:NamedIndividual>
@@ -4194,9 +4207,9 @@
         <imdrfCode>A0301</imdrfCode>
         <riskId>RSK-005</riskId>
         <riskName>Device migration - implant</riskName>
+        <schema:description>Unintended displacement of implant from intended anatomical position</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Unintended displacement of implant from intended anatomical position</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Device migration - implant from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Device migration - implant</rdfs:label>
     </owl:NamedIndividual>
@@ -4215,9 +4228,9 @@
         <imdrfCode>A0302</imdrfCode>
         <riskId>RSK-006</riskId>
         <riskName>Lead dislodgement</riskName>
+        <schema:description>Cardiac lead displacement requiring repositioning or replacement</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Cardiac lead displacement requiring repositioning or replacement</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Lead dislodgement from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Lead dislodgement</rdfs:label>
     </owl:NamedIndividual>
@@ -4236,9 +4249,9 @@
         <imdrfCode>A0401</imdrfCode>
         <riskId>RSK-007</riskId>
         <riskName>Infection - device-related</riskName>
+        <schema:description>Device-related infection at implantation site or systemic sepsis</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Device-related infection at implantation site or systemic sepsis</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Infection - device-related from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Infection - device-related</rdfs:label>
     </owl:NamedIndividual>
@@ -4257,9 +4270,9 @@
         <imdrfCode>A0402</imdrfCode>
         <riskId>RSK-008</riskId>
         <riskName>Biofilm formation</riskName>
+        <schema:description>Bacterial biofilm accumulation on implant surface resistant to antibiotics</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Bacterial biofilm accumulation on implant surface resistant to antibiotics</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Biofilm formation from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Biofilm formation</rdfs:label>
     </owl:NamedIndividual>
@@ -4278,9 +4291,9 @@
         <imdrfCode>A0501</imdrfCode>
         <riskId>RSK-009</riskId>
         <riskName>Battery depletion - premature</riskName>
+        <schema:description>Battery end-of-life earlier than specified, risking therapy interruption</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Battery end-of-life earlier than specified, risking therapy interruption</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Battery depletion - premature from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Battery depletion - premature</rdfs:label>
     </owl:NamedIndividual>
@@ -4299,9 +4312,9 @@
         <imdrfCode>A0502</imdrfCode>
         <riskId>RSK-010</riskId>
         <riskName>Software malfunction</riskName>
+        <schema:description>Software bug causing incorrect dosing, alarming, or therapy delivery</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Software bug causing incorrect dosing, alarming, or therapy delivery</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Software malfunction from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Software malfunction</rdfs:label>
     </owl:NamedIndividual>
@@ -4320,9 +4333,9 @@
         <imdrfCode>A0601</imdrfCode>
         <riskId>RSK-011</riskId>
         <riskName>Radiation overdose</riskName>
+        <schema:description>Unintended ionising radiation exposure exceeding therapeutic dose</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Unintended ionising radiation exposure exceeding therapeutic dose</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Radiation overdose from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Radiation overdose</rdfs:label>
     </owl:NamedIndividual>
@@ -4341,9 +4354,9 @@
         <imdrfCode>A0701</imdrfCode>
         <riskId>RSK-012</riskId>
         <riskName>Metallic artifact - MRI</riskName>
+        <schema:description>Metallic implant causing MRI image artifacts compromising diagnostics</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Metallic implant causing MRI image artifacts compromising diagnostics</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Metallic artifact - MRI from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Metallic artifact - MRI</rdfs:label>
     </owl:NamedIndividual>
@@ -4362,9 +4375,9 @@
         <imdrfCode>A0702</imdrfCode>
         <riskId>RSK-013</riskId>
         <riskName>Electromagnetic interference</riskName>
+        <schema:description>External EMI affecting pacemaker/ICD sensing and pacing functions</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>External EMI affecting pacemaker/ICD sensing and pacing functions</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Electromagnetic interference from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Electromagnetic interference</rdfs:label>
     </owl:NamedIndividual>
@@ -4383,9 +4396,9 @@
         <imdrfCode>B0101</imdrfCode>
         <riskId>RSK-014</riskId>
         <riskName>False positive result</riskName>
+        <schema:description>IVD test returns positive result in absence of target condition</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>IVD test returns positive result in absence of target condition</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for False positive result from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">False positive result</rdfs:label>
     </owl:NamedIndividual>
@@ -4404,9 +4417,9 @@
         <imdrfCode>B0102</imdrfCode>
         <riskId>RSK-015</riskId>
         <riskName>False negative result</riskName>
+        <schema:description>IVD test fails to detect target condition in affected individual</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>IVD test fails to detect target condition in affected individual</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for False negative result from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">False negative result</rdfs:label>
     </owl:NamedIndividual>
@@ -4425,9 +4438,9 @@
         <imdrfCode>B0201</imdrfCode>
         <riskId>RSK-016</riskId>
         <riskName>Cross-reactivity</riskName>
+        <schema:description>Reagent reacts with non-target analyte producing incorrect result</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Reagent reacts with non-target analyte producing incorrect result</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Cross-reactivity from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Cross-reactivity</rdfs:label>
     </owl:NamedIndividual>
@@ -4446,9 +4459,9 @@
         <imdrfCode>B0301</imdrfCode>
         <riskId>RSK-017</riskId>
         <riskName>Contamination - reagent</riskName>
+        <schema:description>Reagent lot contamination leading to systematic diagnostic errors</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Reagent lot contamination leading to systematic diagnostic errors</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Contamination - reagent from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Contamination - reagent</rdfs:label>
     </owl:NamedIndividual>
@@ -4467,9 +4480,9 @@
         <imdrfCode>B0401</imdrfCode>
         <riskId>RSK-018</riskId>
         <riskName>Cybersecurity vulnerability</riskName>
+        <schema:description>Exploitable software vulnerability enabling unauthorized device access</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Exploitable software vulnerability enabling unauthorized device access</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Cybersecurity vulnerability from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Cybersecurity vulnerability</rdfs:label>
     </owl:NamedIndividual>
@@ -4488,9 +4501,9 @@
         <imdrfCode>C0101</imdrfCode>
         <riskId>RSK-019</riskId>
         <riskName>Wear debris - joint implant</riskName>
+        <schema:description>Particulate debris from bearing surfaces causing adverse tissue reaction</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Particulate debris from bearing surfaces causing adverse tissue reaction</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Wear debris - joint implant from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Wear debris - joint implant</rdfs:label>
     </owl:NamedIndividual>
@@ -4509,9 +4522,9 @@
         <imdrfCode>C0201</imdrfCode>
         <riskId>RSK-020</riskId>
         <riskName>Corrosion - metallic implant</riskName>
+        <schema:description>Metallic ion release from corrosion causing local or systemic toxicity</schema:description>
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <terms:description>Metallic ion release from corrosion causing local or systemic toxicity</terms:description>
         <rdfs:comment xml:lang="en">Risk instance for Corrosion - metallic implant from the CSV dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Corrosion - metallic implant</rdfs:label>
     </owl:NamedIndividual>
@@ -4586,12 +4599,6 @@
     <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-    </rdf:Description>
-    <rdf:Description rdf:about="http://purl.org/dc/terms/description">
-        <dc:creator>angel.sandoval</dc:creator>
-        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <rdfs:comment xml:lang="en">Textual description of an incident, risk or FSCA.</rdfs:comment>
-        <rdfs:label xml:lang="en">description</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
         <dc:creator>angel.sandoval</dc:creator>

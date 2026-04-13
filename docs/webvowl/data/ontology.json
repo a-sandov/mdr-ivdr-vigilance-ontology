@@ -2,16 +2,13 @@
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
-    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "https://schema.org", "http://purl.org/dc/terms", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1", "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "https://schema.org", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1", "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology" ],
     "title" : {
       "undefined" : "MDR-IVDR Vigilance Ontology"
     },
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#",
     "version" : "1.0",
     "author" : [ "angel.sandoval" ],
-    "description" : {
-      "undefined" : "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions."
-    },
     "other" : {
       "creator" : [ {
         "identifier" : "creator",
@@ -53,214 +50,214 @@
   },
   "namespace" : [ ],
   "class" : [ {
-    "id" : "10",
+    "id" : "13",
     "type" : "owl:Class"
   }, {
-    "id" : "12",
+    "id" : "15",
     "type" : "owl:Class"
   }, {
-    "id" : "43",
+    "id" : "46",
     "type" : "owl:Class"
   }, {
-    "id" : "19",
-    "type" : "owl:Class"
-  }, {
-    "id" : "21",
-    "type" : "owl:Class"
-  }, {
-    "id" : "48",
-    "type" : "owl:Class"
-  }, {
-    "id" : "16",
-    "type" : "owl:Class"
-  }, {
-    "id" : "23",
-    "type" : "owl:Class"
-  }, {
-    "id" : "26",
-    "type" : "owl:Class"
-  }, {
-    "id" : "64",
-    "type" : "owl:Class"
-  }, {
-    "id" : "7",
-    "type" : "owl:Class"
-  }, {
-    "id" : "30",
-    "type" : "owl:Class"
-  }, {
-    "id" : "65",
-    "type" : "owl:Class"
-  }, {
-    "id" : "87",
-    "type" : "owl:Class"
-  }, {
-    "id" : "66",
-    "type" : "owl:Class"
-  }, {
-    "id" : "14",
-    "type" : "owl:Class"
-  }, {
-    "id" : "61",
-    "type" : "owl:Class"
-  }, {
-    "id" : "34",
-    "type" : "owl:Class"
-  }, {
-    "id" : "39",
-    "type" : "owl:Class"
-  }, {
-    "id" : "143",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "67",
-    "type" : "owl:Class"
-  }, {
-    "id" : "53",
-    "type" : "owl:Class"
-  }, {
-    "id" : "124",
-    "type" : "owl:Class"
-  }, {
-    "id" : "47",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "105",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "138",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "173",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "8",
-    "type" : "owl:Class"
-  }, {
-    "id" : "63",
-    "type" : "owl:Class"
-  }, {
-    "id" : "174",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "96",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "122",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "4",
-    "type" : "owl:Class"
-  }, {
-    "id" : "86",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "70",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "90",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "81",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "51",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "150",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "118",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "109",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "17",
+    "id" : "22",
     "type" : "owl:Class"
   }, {
     "id" : "24",
     "type" : "owl:Class"
   }, {
-    "id" : "94",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "146",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "178",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "180",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "79",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "148",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "92",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "62",
+    "id" : "51",
     "type" : "owl:Class"
   }, {
-    "id" : "5",
+    "id" : "19",
     "type" : "owl:Class"
   }, {
-    "id" : "57",
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "67",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
     "type" : "owl:Class"
   }, {
     "id" : "68",
     "type" : "owl:Class"
   }, {
+    "id" : "90",
+    "type" : "owl:Class"
+  }, {
+    "id" : "69",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "127",
+    "type" : "owl:Class"
+  }, {
+    "id" : "175",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "141",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "66",
+    "type" : "owl:Class"
+  }, {
+    "id" : "108",
+    "type" : "rdfs:Datatype"
+  }, {
     "id" : "177",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "55",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "36",
-    "type" : "owl:Class"
-  }, {
-    "id" : "101",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "120",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "1",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "41",
-    "type" : "owl:Class"
-  }, {
-    "id" : "126",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "72",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "83",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "60",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "45",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "99",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "204",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "74",
+    "id" : "7",
     "type" : "owl:Class"
   }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "112",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "54",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "178",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "152",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "180",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "150",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "148",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "1",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "4",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Datatype"
+  }, {
     "id" : "190",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
+    "type" : "owl:Class"
+  }, {
+    "id" : "204",
     "type" : "rdfs:Datatype"
   } ],
   "classAttribute" : [ {
@@ -288,9 +285,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_011",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -315,9 +309,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_005",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -342,9 +333,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_003",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -369,9 +357,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_015",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -397,8 +382,8 @@
     "comment" : {
       "en" : "Corrective action that is performed without removing the product from its location."
     },
-    "id" : "10",
-    "superClasses" : [ "8" ]
+    "id" : "13",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#MDRFSCA",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -424,8 +409,8 @@
     "comment" : {
       "en" : "Field safety corrective action associated with a device regulated under MDR."
     },
-    "id" : "12",
-    "superClasses" : [ "8" ]
+    "id" : "15",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#RegulatoryFramework",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -500,7 +485,7 @@
     "comment" : {
       "en" : "European regulatory framework applicable to the device, such as MDR or IVDR."
     },
-    "id" : "43"
+    "id" : "46"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SeriousIncident",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -526,9 +511,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_009",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -553,9 +535,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_008",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -578,38 +557,8 @@
         "en" : "INC-008"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_007",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery."
-      },
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Incident instance for record INC-007 from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "INC_007",
-        "en" : "INC-007"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_018",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -632,11 +581,8 @@
         "en" : "INC-018"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_006",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_007",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -652,18 +598,15 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-006 from the CSV dataset."
+        "en" : "Incident instance for record INC-007 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_006",
-        "en" : "INC-006"
+        "IRI-based" : "INC_007",
+        "en" : "INC-007"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_017",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -686,11 +629,8 @@
         "en" : "INC-017"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_016",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_006",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -706,18 +646,15 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-016 from the CSV dataset."
+        "en" : "Incident instance for record INC-006 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_016",
-        "en" : "INC-016"
+        "IRI-based" : "INC_006",
+        "en" : "INC-006"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_005",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -740,11 +677,8 @@
         "en" : "INC-005"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_004",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_016",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -760,18 +694,15 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-004 from the CSV dataset."
+        "en" : "Incident instance for record INC-016 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_004",
-        "en" : "INC-004"
+        "IRI-based" : "INC_016",
+        "en" : "INC-016"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_015",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -794,11 +725,8 @@
         "en" : "INC-015"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_014",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_004",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -814,18 +742,15 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-014 from the CSV dataset."
+        "en" : "Incident instance for record INC-004 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_014",
-        "en" : "INC-014"
+        "IRI-based" : "INC_004",
+        "en" : "INC-004"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_003",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -848,11 +773,32 @@
         "en" : "INC-003"
       }
     }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_014",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Incident instance for record INC-014 from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "INC_014",
+        "en" : "INC-014"
+      }
+    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_002",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -877,9 +823,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_013",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -904,9 +847,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_012",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -931,9 +871,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_001",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -958,9 +895,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_011",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -985,9 +919,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_010",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1012,9 +943,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_020",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1040,8 +968,8 @@
     "comment" : {
       "en" : "Incident that led or could lead to serious deterioration of health or death."
     },
-    "id" : "19",
-    "superClasses" : [ "17" ]
+    "id" : "22",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#IVDDiagnosticErrorIncident",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1067,8 +995,8 @@
     "comment" : {
       "en" : "Incident involving an IVD device and linked to a risk in the Diagnostic Error category."
     },
-    "id" : "21",
-    "superClasses" : [ "17" ]
+    "id" : "24",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InterferenceRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1094,9 +1022,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_013",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "External EMI affecting pacemaker/ICD sensing and pacing functions"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1121,9 +1046,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_012",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Metallic implant causing MRI image artifacts compromising diagnostics"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1149,8 +1071,8 @@
     "comment" : {
       "en" : "Risk related to interference with other devices or systems."
     },
-    "id" : "48",
-    "superClasses" : [ "26" ]
+    "id" : "51",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#NearMissIncident",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1176,9 +1098,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_019",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1204,8 +1123,8 @@
     "comment" : {
       "en" : "Incident that did not cause harm but could have done so."
     },
-    "id" : "16",
-    "superClasses" : [ "17" ]
+    "id" : "19",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InconsistentRegulatoryDevice",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1231,8 +1150,8 @@
     "comment" : {
       "en" : "Medical device whose risk class is incompatible with its regulatory framework"
     },
-    "id" : "23",
-    "superClasses" : [ "24" ]
+    "id" : "26",
+    "superClasses" : [ "27" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Risk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1255,11 +1174,11 @@
       "IRI-based" : "Risk",
       "en" : "Risk"
     },
-    "subClasses" : [ "61", "62", "48", "63", "64", "65", "66", "67", "68", "36" ],
+    "subClasses" : [ "64", "65", "51", "66", "67", "68", "69", "70", "71", "39" ],
     "comment" : {
       "en" : "Identified risk associated with a medical device or incident."
     },
-    "id" : "26"
+    "id" : "29"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InfectionRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1285,9 +1204,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_007",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Device-related infection at implantation site or systemic sepsis"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1312,9 +1228,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_008",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Bacterial biofilm accumulation on implant surface resistant to antibiotics"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1340,8 +1253,8 @@
     "comment" : {
       "en" : "Risk related to infection caused or facilitated by a device."
     },
-    "id" : "64",
-    "superClasses" : [ "26" ]
+    "id" : "67",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#UserNotice",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1367,9 +1280,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_009",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1394,9 +1304,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_007",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1421,9 +1328,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_014",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1449,8 +1353,8 @@
     "comment" : {
       "en" : "The document sent by the manufacturer to users or customers in relation to an FSCA."
     },
-    "id" : "7",
-    "superClasses" : [ "8" ]
+    "id" : "10",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#RiskClass",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1597,7 +1501,7 @@
     "comment" : {
       "en" : "Regulatory risk class assigned to a medical device."
     },
-    "id" : "30"
+    "id" : "31"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ContaminationRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1623,9 +1527,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_017",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Reagent lot contamination leading to systematic diagnostic errors"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1651,8 +1552,8 @@
     "comment" : {
       "en" : "Risk related to contamination of a medical device or diagnostic product."
     },
-    "id" : "65",
-    "superClasses" : [ "26" ]
+    "id" : "68",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Severity",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1751,7 +1652,7 @@
     "comment" : {
       "en" : "Severity level associated with a risk."
     },
-    "id" : "87"
+    "id" : "90"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InjuryRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1777,9 +1678,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_003",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Thrombus formation on device surface causing embolic events"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1804,9 +1702,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_004",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Mechanical destruction of red blood cells by pump mechanism"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1832,8 +1727,8 @@
     "comment" : {
       "en" : "Risk related to physical injury to a patient or user."
     },
-    "id" : "66",
-    "superClasses" : [ "26" ]
+    "id" : "69",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SafetyAlert",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1859,9 +1754,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_004",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1886,9 +1778,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_001",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1913,9 +1802,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_013",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1941,8 +1827,8 @@
     "comment" : {
       "en" : "Official communication that warns about a specific risk associated with a medical device."
     },
-    "id" : "14",
-    "superClasses" : [ "8" ]
+    "id" : "17",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#MalfunctionRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -1968,9 +1854,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_002",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Structural failure of mechanical components under physiological load"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -1995,9 +1878,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_005",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Unintended displacement of implant from intended anatomical position"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2022,9 +1902,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_006",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Cardiac lead displacement requiring repositioning or replacement"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2049,9 +1926,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_009",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Battery end-of-life earlier than specified, risking therapy interruption"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2076,9 +1950,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_001",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Complete loss of electrical function leading to device shutdown"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2104,8 +1975,8 @@
     "comment" : {
       "en" : "Risk related to device malfunction or failure."
     },
-    "id" : "61",
-    "superClasses" : [ "26" ]
+    "id" : "64",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://xmlns.com/foaf/0.1/Organization",
     "baseIri" : "http://xmlns.com/foaf/0.1",
@@ -2128,12 +1999,12 @@
       "IRI-based" : "Organization",
       "en" : "Organization"
     },
-    "subClasses" : [ "5", "4" ],
+    "subClasses" : [ "8", "7" ],
     "comment" : {
       "en" : "Organization from the FOAF vocabulary."
     },
     "attributes" : [ "external" ],
-    "id" : "34"
+    "id" : "37"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Recall",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -2159,9 +2030,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_010",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2186,9 +2054,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_008",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2213,9 +2078,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_006",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2240,9 +2102,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_012",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2267,9 +2126,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_002",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2295,13 +2151,16 @@
     "comment" : {
       "en" : "Any measure aimed at achieving the return of a product that has already been made available to the end user or healthcare centers."
     },
-    "id" : "39",
-    "superClasses" : [ "8" ]
+    "id" : "42",
+    "superClasses" : [ "11" ]
   }, {
-    "instances" : 0,
-    "union" : [ "26", "17", "8" ],
-    "attributes" : [ "union", "anonymous" ],
-    "id" : "143"
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "date",
+      "en" : "date"
+    }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#RadiationRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -2327,9 +2186,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_011",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Unintended ionising radiation exposure exceeding therapeutic dose"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2355,8 +2211,8 @@
     "comment" : {
       "en" : "Risk related to radiation exposure or emission."
     },
-    "id" : "67",
-    "superClasses" : [ "26" ]
+    "id" : "70",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Probability",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -2455,7 +2311,7 @@
     "comment" : {
       "en" : "Probability level associated with a risk."
     },
-    "id" : "53"
+    "id" : "56"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#FSCAStatus",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -2530,34 +2386,34 @@
     "comment" : {
       "en" : "Status of a field safety corrective action."
     },
-    "id" : "124"
+    "id" : "127"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "47",
+    "id" : "175",
     "label" : {
       "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "105",
+    "id" : "50",
     "label" : {
       "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "138",
+    "id" : "102",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "173",
+    "id" : "141",
     "label" : {
-      "IRI-based" : "boolean"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#FSCA",
@@ -2581,11 +2437,11 @@
       "IRI-based" : "FSCA",
       "en" : "Field Safety Corrective Action"
     },
-    "subClasses" : [ "39", "7", "10", "12", "14" ],
+    "subClasses" : [ "42", "10", "13", "15", "17" ],
     "comment" : {
       "en" : "Corrective action taken in the field to reduce a risk associated with a medical device."
     },
-    "id" : "8"
+    "id" : "11"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#DiagnosticRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -2611,9 +2467,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_014",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "IVD test returns positive result in absence of target condition"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2638,9 +2491,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_015",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "IVD test fails to detect target condition in affected individual"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2665,9 +2515,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_016",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Reagent reacts with non-target analyte producing incorrect result"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -2693,26 +2540,26 @@
     "comment" : {
       "en" : "Risk related to diagnostic performance or diagnostic use."
     },
-    "id" : "63",
-    "superClasses" : [ "26" ]
+    "id" : "66",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "174",
+    "id" : "108",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "177",
     "label" : {
       "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "96",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "122",
+    "id" : "99",
     "label" : {
       "IRI-based" : "string"
     }
@@ -2934,12 +2781,19 @@
     "comment" : {
       "en" : "Regulatory authority responsible for oversight of medical devices and vigilance activities."
     },
-    "id" : "4",
-    "superClasses" : [ "34" ]
+    "id" : "7",
+    "superClasses" : [ "37" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "string"
+    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "86",
+    "id" : "89",
     "label" : {
       "IRI-based" : "date",
       "en" : "date"
@@ -2947,49 +2801,42 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "70",
+    "id" : "125",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "90",
+    "id" : "93",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "81",
+    "id" : "112",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#int",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "51",
+    "id" : "54",
     "label" : {
       "IRI-based" : "int"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "150",
+    "id" : "73",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "118",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "109",
+    "id" : "121",
     "label" : {
       "IRI-based" : "string"
     }
@@ -3015,11 +2862,11 @@
       "IRI-based" : "Incident",
       "en" : "Incident"
     },
-    "subClasses" : [ "16", "19", "21" ],
+    "subClasses" : [ "19", "22", "24" ],
     "comment" : {
       "en" : "Vigilance incident associated with a medical device."
     },
-    "id" : "17"
+    "id" : "20"
   }, {
     "iri" : "https://schema.org/MedicalDevice",
     "baseIri" : "https://schema.org",
@@ -3643,16 +3490,23 @@
         "en" : "Harmony Prenatal Test"
       }
     } ],
-    "subClasses" : [ "23" ],
+    "subClasses" : [ "26" ],
     "comment" : {
       "en" : "Medical device registered in the catalogue under MDR or IVDR."
     },
     "attributes" : [ "external" ],
-    "id" : "24"
+    "id" : "27"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "178",
+    "label" : {
+      "IRI-based" : "string"
+    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "94",
+    "id" : "97",
     "label" : {
       "IRI-based" : "date",
       "en" : "date"
@@ -3660,16 +3514,17 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "146",
+    "id" : "152",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "178",
+    "id" : "95",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "date",
+      "en" : "date"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -3679,12 +3534,11 @@
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "79",
+    "id" : "150",
     "label" : {
-      "IRI-based" : "date",
-      "en" : "date"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -3692,14 +3546,6 @@
     "id" : "148",
     "label" : {
       "IRI-based" : "boolean"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#date",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "92",
-    "label" : {
-      "IRI-based" : "date",
-      "en" : "date"
     }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#MaterialRisk",
@@ -3726,9 +3572,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_019",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Particulate debris from bearing surfaces causing adverse tissue reaction"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -3753,9 +3596,6 @@
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_020",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Metallic ion release from corrosion causing local or systemic toxicity"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -3781,8 +3621,8 @@
     "comment" : {
       "en" : "Risk related to the materials used in a device."
     },
-    "id" : "62",
-    "superClasses" : [ "26" ]
+    "id" : "65",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#Manufacturer",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -3830,30 +3670,6 @@
         "en" : "Roche Diagnostics GmbH"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_004",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Manufacturer instance for Philips Medical Systems from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "MAN_004",
-        "en" : "Philips Medical Systems"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_015",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -3876,6 +3692,30 @@
       "labels" : {
         "IRI-based" : "MAN_015",
         "en" : "bioMérieux SA"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_004",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Manufacturer instance for Philips Medical Systems from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "MAN_004",
+        "en" : "Philips Medical Systems"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_003",
@@ -4169,8 +4009,8 @@
     "comment" : {
       "en" : "Organization responsible for manufacturing and registering a medical device."
     },
-    "id" : "5",
-    "superClasses" : [ "34" ]
+    "id" : "8",
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://schema.org/Country",
     "baseIri" : "https://schema.org",
@@ -4254,36 +4094,6 @@
         "en" : "Switzerland"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#France",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ],
-        "seeAlso" : [ {
-          "identifier" : "seeAlso",
-          "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/France",
-          "type" : "iri"
-        } ]
-      },
-      "comment" : {
-        "en" : "Country individual for France."
-      },
-      "labels" : {
-        "IRI-based" : "France",
-        "en" : "France"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Netherlands",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -4314,7 +4124,7 @@
         "en" : "Netherlands"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Poland",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#France",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
         "date" : [ {
@@ -4332,46 +4142,16 @@
         "seeAlso" : [ {
           "identifier" : "seeAlso",
           "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/Poland",
+          "value" : "https://dbpedia.org/resource/France",
           "type" : "iri"
         } ]
       },
       "comment" : {
-        "en" : "Country individual for Poland."
+        "en" : "Country individual for France."
       },
       "labels" : {
-        "IRI-based" : "Poland",
-        "en" : "Poland"
-      }
-    }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Denmark",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ],
-        "seeAlso" : [ {
-          "identifier" : "seeAlso",
-          "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/Denmark",
-          "type" : "iri"
-        } ]
-      },
-      "comment" : {
-        "en" : "Country individual for Denmark."
-      },
-      "labels" : {
-        "IRI-based" : "Denmark",
-        "en" : "Denmark"
+        "IRI-based" : "France",
+        "en" : "France"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Germany",
@@ -4432,6 +4212,66 @@
       "labels" : {
         "IRI-based" : "Ireland",
         "en" : "Ireland"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Denmark",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ],
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Denmark",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "en" : "Country individual for Denmark."
+      },
+      "labels" : {
+        "IRI-based" : "Denmark",
+        "en" : "Denmark"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Poland",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ],
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Poland",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "en" : "Country individual for Poland."
+      },
+      "labels" : {
+        "IRI-based" : "Poland",
+        "en" : "Poland"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Italy",
@@ -4558,7 +4398,7 @@
       "en" : "Country from the Schema.org vocabulary."
     },
     "attributes" : [ "external" ],
-    "id" : "57"
+    "id" : "60"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SoftwareRisk",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -4584,9 +4424,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_010",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Software bug causing incorrect dosing, alarming, or therapy delivery"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -4612,21 +4449,21 @@
     "comment" : {
       "en" : "Risk related to software components or software behavior."
     },
-    "id" : "68",
-    "superClasses" : [ "26" ]
+    "id" : "71",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "177",
+    "id" : "58",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "55",
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "1",
     "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
+      "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#CybersecurityRisk",
@@ -4653,9 +4490,6 @@
     "individuals" : [ {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_018",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "description" : {
-        "undefined" : "Exploitable software vulnerability enabling unauthorized device access"
-      },
       "annotations" : {
         "date" : [ {
           "identifier" : "date",
@@ -4681,28 +4515,26 @@
     "comment" : {
       "en" : "Risk related to cybersecurity vulnerabilities or incidents."
     },
-    "id" : "36",
-    "superClasses" : [ "26" ]
+    "id" : "39",
+    "superClasses" : [ "29" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "101",
+    "id" : "5",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
+    "instances" : 0,
+    "union" : [ "29", "20", "11" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "4"
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "120",
+    "id" : "129",
     "label" : {
       "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2002/07/owl#Thing",
-    "baseIri" : "http://owl2vowl.de",
-    "id" : "1",
-    "label" : {
-      "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#RiskCategory",
@@ -4874,56 +4706,55 @@
     "comment" : {
       "en" : "Category used to classify risks."
     },
-    "id" : "41"
+    "id" : "44"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "126",
+    "id" : "104",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "72",
+    "id" : "123",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "83",
+    "id" : "75",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "60",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "190",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#int",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "45",
+    "id" : "48",
     "label" : {
       "IRI-based" : "int"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "99",
+    "id" : "63",
     "label" : {
       "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#date",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "204",
-    "label" : {
-      "IRI-based" : "date",
-      "en" : "date"
     }
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#DeviceType",
@@ -5119,13 +4950,14 @@
     "comment" : {
       "en" : "Type of medical device."
     },
-    "id" : "74"
+    "id" : "77"
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "190",
+    "id" : "204",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "date",
+      "en" : "date"
     }
   } ],
   "property" : [ {
@@ -5133,169 +4965,163 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "3",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "6",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "9",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "11",
+    "id" : "12",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "13",
+    "id" : "14",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "15",
+    "id" : "16",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "18",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "20",
+    "id" : "21",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "22",
+    "id" : "23",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "25",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "27",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "29",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "31",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "33",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "35",
-    "type" : "rdfs:SubClassOf"
+    "id" : "28",
+    "type" : "owl:objectProperty"
   }, {
-    "id" : "37",
+    "id" : "30",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "36",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "38",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "40",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "43",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "44",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "46",
+    "id" : "47",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "49",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "50",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "52",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "54",
+    "id" : "53",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "56",
+    "id" : "55",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "59",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "42",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "69",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "71",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "28",
+    "id" : "45",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "73",
+    "id" : "62",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "33",
     "type" : "owl:objectProperty"
   }, {
     "id" : "76",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "78",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "80",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "82",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "84",
+    "id" : "79",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "85",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "88",
+    "id" : "87",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "89",
+    "id" : "88",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "91",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "93",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "75",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "95",
+    "id" : "92",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "97",
-    "type" : "owl:disjointWith"
+    "id" : "94",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "98",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "100",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "102",
     "type" : "owl:disjointWith"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "103",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "104",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "106",
     "type" : "owl:disjointWith"
   }, {
     "id" : "107",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "108",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "110",
     "type" : "owl:disjointWith"
   }, {
     "id" : "111",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "112",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "113",
     "type" : "owl:disjointWith"
@@ -5303,47 +5129,47 @@
     "id" : "114",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "2",
-    "type" : "owl:objectProperty"
+    "id" : "115",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "116",
     "type" : "owl:disjointWith"
   }, {
     "id" : "117",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "2",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "119",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "121",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "123",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "125",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "127",
     "type" : "owl:disjointWith"
+  }, {
+    "id" : "120",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "122",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "126",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "128",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "129",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "130",
-    "type" : "owl:objectProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "131",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "132",
     "type" : "owl:disjointWith"
   }, {
     "id" : "133",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "134",
     "type" : "owl:disjointWith"
@@ -5355,43 +5181,46 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "137",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "138",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "139",
     "type" : "owl:disjointWith"
   }, {
     "id" : "140",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "141",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "142",
     "type" : "owl:disjointWith"
+  }, {
+    "id" : "143",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "144",
     "type" : "owl:disjointWith"
   }, {
     "id" : "145",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "146",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "147",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "32",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "149",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "58",
+    "id" : "35",
     "type" : "owl:objectProperty"
   }, {
     "id" : "151",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
-    "id" : "152",
-    "type" : "owl:disjointWith"
+    "id" : "61",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "153",
     "type" : "owl:disjointWith"
@@ -5403,34 +5232,34 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "156",
-    "type" : "owl:objectProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "157",
     "type" : "owl:disjointWith"
   }, {
     "id" : "158",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "159",
     "type" : "owl:disjointWith"
   }, {
     "id" : "160",
-    "type" : "owl:objectProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "161",
     "type" : "owl:disjointWith"
   }, {
     "id" : "162",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "163",
-    "type" : "owl:objectProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "164",
     "type" : "owl:disjointWith"
   }, {
     "id" : "165",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "166",
     "type" : "owl:disjointWith"
@@ -5453,11 +5282,14 @@
     "id" : "172",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "175",
-    "type" : "owl:objectProperty"
+    "id" : "173",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "174",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "176",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "179",
     "type" : "owl:objectProperty"
@@ -5525,13 +5357,13 @@
     "id" : "202",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "115",
+    "id" : "118",
     "type" : "owl:objectProperty"
   }, {
     "id" : "203",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "77",
+    "id" : "80",
     "type" : "owl:objectProperty"
   }, {
     "id" : "205",
@@ -5561,9 +5393,19 @@
     "attributes" : [ "external", "object" ],
     "id" : "0"
   }, {
+    "iri" : "https://schema.org/description",
+    "baseIri" : "https://schema.org",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "description"
+    },
+    "domain" : "4",
+    "attributes" : [ "external", "datatype", "functional" ],
+    "id" : "3"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isCompetentAuthorityOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "5",
+    "range" : "8",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5582,56 +5424,56 @@
       "IRI-based" : "isCompetentAuthorityOf",
       "en" : "is competent authority of"
     },
-    "domain" : "4",
+    "domain" : "7",
     "comment" : {
       "en" : "Relates a competent authority to a manufacturer under its oversight."
     },
     "attributes" : [ "object" ],
-    "id" : "3"
-  }, {
-    "range" : "8",
-    "domain" : "7",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "6"
   }, {
-    "range" : "8",
+    "range" : "11",
     "domain" : "10",
     "attributes" : [ "anonymous", "object" ],
     "id" : "9"
   }, {
-    "range" : "8",
-    "domain" : "12",
+    "range" : "11",
+    "domain" : "13",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "11"
+    "id" : "12"
   }, {
-    "range" : "8",
-    "domain" : "14",
+    "range" : "11",
+    "domain" : "15",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "13"
+    "id" : "14"
   }, {
-    "range" : "17",
-    "domain" : "16",
+    "range" : "11",
+    "domain" : "17",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "15"
+    "id" : "16"
   }, {
-    "range" : "17",
+    "range" : "20",
     "domain" : "19",
     "attributes" : [ "anonymous", "object" ],
     "id" : "18"
   }, {
-    "range" : "17",
-    "domain" : "21",
+    "range" : "20",
+    "domain" : "22",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "20"
+    "id" : "21"
   }, {
-    "range" : "24",
-    "domain" : "23",
+    "range" : "20",
+    "domain" : "24",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "22"
+    "id" : "23"
+  }, {
+    "range" : "27",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "25"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isRiskOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "17",
+    "range" : "20",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5650,45 +5492,16 @@
       "IRI-based" : "isRiskOf",
       "en" : "is risk of"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Relates a risk to the incident with which it is associated."
     },
     "attributes" : [ "object" ],
-    "id" : "25"
-  }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasDevice",
-    "inverse" : "28",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "24",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasDevice",
-      "en" : "has device"
-    },
-    "domain" : "17",
-    "comment" : {
-      "en" : "Relates an incident to the medical device involved."
-    },
-    "attributes" : [ "functional", "object" ],
-    "id" : "27"
+    "id" : "28"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isRiskClassOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "24",
+    "range" : "27",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5707,17 +5520,46 @@
       "IRI-based" : "isRiskClassOf",
       "en" : "is risk class of"
     },
-    "domain" : "30",
+    "domain" : "31",
     "comment" : {
       "en" : "Relates a risk class to a medical device classified under it."
     },
     "attributes" : [ "object" ],
-    "id" : "29"
+    "id" : "30"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasDevice",
+    "inverse" : "33",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "27",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "en" : "has device"
+    },
+    "domain" : "20",
+    "comment" : {
+      "en" : "Relates an incident to the medical device involved."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "32"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasManufacturer",
-    "inverse" : "32",
+    "inverse" : "35",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "5",
+    "range" : "8",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5736,37 +5578,37 @@
       "IRI-based" : "hasManufacturer",
       "en" : "has manufacturer"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Relates a medical device to its manufacturer."
     },
     "attributes" : [ "functional", "object" ],
-    "id" : "31"
+    "id" : "34"
   }, {
-    "range" : "34",
-    "domain" : "5",
+    "range" : "37",
+    "domain" : "8",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "33"
+    "id" : "36"
   }, {
-    "range" : "26",
-    "domain" : "36",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "35"
-  }, {
-    "range" : "34",
-    "domain" : "4",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "37"
-  }, {
-    "range" : "8",
+    "range" : "29",
     "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "38"
   }, {
+    "range" : "37",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "40"
+  }, {
+    "range" : "11",
+    "domain" : "42",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "41"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasRiskCategory",
-    "inverse" : "42",
+    "inverse" : "45",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "41",
+    "range" : "44",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5785,16 +5627,16 @@
       "IRI-based" : "hasRiskCategory",
       "en" : "has risk category"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Relates a risk to its risk category."
     },
     "attributes" : [ "object" ],
-    "id" : "40"
+    "id" : "43"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#patientAge",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "45",
+    "range" : "48",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5813,16 +5655,16 @@
       "IRI-based" : "patientAge",
       "en" : "patient age"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Age of the patient involved in the incident."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "44"
+    "id" : "47"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isImplantable",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "47",
+    "range" : "50",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5841,16 +5683,16 @@
       "IRI-based" : "isImplantable",
       "en" : "is implantable"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Indicates whether the device is implantable."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "46"
+    "id" : "49"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isFSCAOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "17",
+    "range" : "20",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5869,16 +5711,16 @@
       "IRI-based" : "isFSCAOf",
       "en" : "is FSCA of"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Relates a field safety corrective action to the incident that it addresses."
     },
     "attributes" : [ "object" ],
-    "id" : "49"
+    "id" : "52"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#devicesAffected",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "51",
+    "range" : "54",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5897,16 +5739,16 @@
       "IRI-based" : "devicesAffected",
       "en" : "devices affected"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Number of devices affected by the field safety corrective action."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "50"
+    "id" : "53"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isProbabilityOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "26",
+    "range" : "29",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5925,27 +5767,27 @@
       "IRI-based" : "isProbabilityOf",
       "en" : "is probability of"
     },
-    "domain" : "53",
+    "domain" : "56",
     "comment" : {
       "en" : "Relates a probability level to a risk associated with it."
     },
     "attributes" : [ "object" ],
-    "id" : "52"
+    "id" : "55"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
     "baseIri" : "http://www.w3.org/2002/07/owl",
-    "range" : "55",
+    "range" : "58",
     "label" : {
       "IRI-based" : "topDataProperty"
     },
     "domain" : "1",
     "attributes" : [ "external", "datatype" ],
-    "id" : "54"
+    "id" : "57"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isCountryOfReport",
-    "inverse" : "58",
+    "inverse" : "61",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "17",
+    "range" : "20",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -5964,44 +5806,16 @@
       "IRI-based" : "isCountryOfReport",
       "en" : "is country of report"
     },
-    "domain" : "57",
+    "domain" : "60",
     "comment" : {
       "en" : "Relates a country to an incident reported in it."
     },
     "attributes" : [ "object" ],
-    "id" : "56"
-  }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#riskId",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "60",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "riskId",
-      "en" : "risk ID"
-    },
-    "domain" : "26",
-    "comment" : {
-      "en" : "Identifier of the risk in the source dataset."
-    },
-    "attributes" : [ "datatype", "functional" ],
     "id" : "59"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isRiskCategoryOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "26",
+    "range" : "29",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6020,16 +5834,44 @@
       "IRI-based" : "isRiskCategoryOf",
       "en" : "is risk category of"
     },
-    "domain" : "41",
+    "domain" : "44",
     "comment" : {
       "en" : "Relates a risk category to a risk classified under it."
     },
     "attributes" : [ "object" ],
-    "id" : "42"
+    "id" : "45"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#riskId",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "63",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "riskId",
+      "en" : "risk ID"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Identifier of the risk in the source dataset."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "62"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#eudamedSRN",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "70",
+    "range" : "73",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6048,16 +5890,16 @@
       "IRI-based" : "eudamedSRN",
       "en" : "EUDAMED SRN"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Single registration number of the manufacturer in EUDAMED."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "69"
+    "id" : "72"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#scope",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "72",
+    "range" : "75",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6076,16 +5918,16 @@
       "IRI-based" : "scope",
       "en" : "scope"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Scope or reach of the field safety corrective action."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "71"
+    "id" : "74"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isDeviceOfIncident",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "17",
+    "range" : "20",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6104,17 +5946,17 @@
       "IRI-based" : "isDeviceOfIncident",
       "en" : "is device of incident"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Relates a medical device to an incident in which it is involved."
     },
     "attributes" : [ "object" ],
-    "id" : "28"
+    "id" : "33"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType",
-    "inverse" : "75",
+    "inverse" : "78",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "74",
+    "range" : "77",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6133,17 +5975,17 @@
       "IRI-based" : "affectedDeviceType",
       "en" : "affected device type"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Relates a risk to the type of device affected by it."
     },
     "attributes" : [ "object" ],
-    "id" : "73"
+    "id" : "76"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasRegulatoryFramework",
-    "inverse" : "77",
+    "inverse" : "80",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "43",
+    "range" : "46",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6162,16 +6004,16 @@
       "IRI-based" : "hasRegulatoryFramework",
       "en" : "has regulatory framework"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Relates a medical device to the regulatory framework that applies to it."
     },
     "attributes" : [ "functional", "object" ],
-    "id" : "76"
+    "id" : "79"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "79",
+    "range" : "82",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6190,16 +6032,16 @@
       "IRI-based" : "actionDate",
       "en" : "action date"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Date when the field safety corrective action was initiated."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "78"
+    "id" : "81"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#fscaId",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "81",
+    "range" : "84",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6218,16 +6060,16 @@
       "IRI-based" : "fscaId",
       "en" : "FSCA ID"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Identifier of the field safety corrective action in the source dataset."
     },
     "attributes" : [ "datatype" ],
-    "id" : "80"
+    "id" : "83"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#riskName",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "83",
+    "range" : "86",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6246,17 +6088,17 @@
       "IRI-based" : "riskName",
       "en" : "risk name"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Name or short designation of the risk."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "82"
+    "id" : "85"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasFSCA",
-    "inverse" : "49",
+    "inverse" : "52",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "8",
+    "range" : "11",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6275,16 +6117,16 @@
       "IRI-based" : "hasFSCA",
       "en" : "has FSCA"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Relates an incident to a field safety corrective action."
     },
     "attributes" : [ "object" ],
-    "id" : "84"
+    "id" : "87"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#eventDate",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "86",
+    "range" : "89",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6303,16 +6145,16 @@
       "IRI-based" : "eventDate",
       "en" : "event date"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Date when the incident event occurred."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "85"
+    "id" : "88"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isRiskSeverityOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "26",
+    "range" : "29",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6331,16 +6173,16 @@
       "IRI-based" : "isRiskSeverityOf",
       "en" : "is risk severity of"
     },
-    "domain" : "87",
+    "domain" : "90",
     "comment" : {
       "en" : "Relates a severity level to a risk associated with it."
     },
     "attributes" : [ "object" ],
-    "id" : "88"
+    "id" : "91"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#imdrfCode",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "90",
+    "range" : "93",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6359,16 +6201,16 @@
       "IRI-based" : "imdrfCode",
       "en" : "IMDRF code"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "IMDRF code assigned to a risk."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "89"
+    "id" : "92"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#closureDate",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "92",
+    "range" : "95",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6387,44 +6229,16 @@
       "IRI-based" : "closureDate",
       "en" : "closure date"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Date when the field safety corrective action was closed."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "91"
-  }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#detectionDate",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "94",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "detectionDate",
-      "en" : "detection date"
-    },
-    "domain" : "17",
-    "comment" : {
-      "en" : "Date when the incident was detected."
-    },
-    "attributes" : [ "datatype", "functional" ],
-    "id" : "93"
+    "id" : "94"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isAffectedDeviceTypeOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "26",
+    "range" : "29",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6443,16 +6257,44 @@
       "IRI-based" : "isAffectedDeviceTypeOf",
       "en" : "is affected device type of"
     },
-    "domain" : "74",
+    "domain" : "77",
     "comment" : {
       "en" : "Relates a device type to a risk that affects it."
     },
     "attributes" : [ "object" ],
-    "id" : "75"
+    "id" : "78"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#detectionDate",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "97",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "detectionDate",
+      "en" : "detection date"
+    },
+    "domain" : "20",
+    "comment" : {
+      "en" : "Date when the incident was detected."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "96"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#intendedPurpose",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "96",
+    "range" : "99",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6471,21 +6313,21 @@
       "IRI-based" : "intendedPurpose",
       "en" : "intended purpose"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Intended medical purpose of the device."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "95"
+    "id" : "98"
   }, {
-    "range" : "48",
-    "domain" : "66",
+    "range" : "51",
+    "domain" : "69",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "97"
+    "id" : "100"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#outcome",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "99",
+    "range" : "102",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6504,16 +6346,16 @@
       "IRI-based" : "outcome",
       "en" : "outcome"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Outcome reported for the incident."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "98"
+    "id" : "101"
   }, {
     "iri" : "https://schema.org/email",
     "baseIri" : "https://schema.org",
-    "range" : "101",
+    "range" : "104",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6532,26 +6374,26 @@
       "IRI-based" : "email",
       "en" : "email"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Email address of the manufacturer."
     },
     "attributes" : [ "external", "datatype", "functional" ],
-    "id" : "100"
-  }, {
-    "range" : "68",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "102"
-  }, {
-    "range" : "67",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "103"
+  }, {
+    "range" : "71",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "105"
+  }, {
+    "range" : "70",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "106"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isIVD",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "105",
+    "range" : "108",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6570,26 +6412,26 @@
       "IRI-based" : "isIVD",
       "en" : "is IVD"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Indicates whether the device is an in vitro diagnostic device."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "104"
-  }, {
-    "range" : "48",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "106"
-  }, {
-    "range" : "66",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "107"
+  }, {
+    "range" : "51",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "109"
+  }, {
+    "range" : "69",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "110"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#eudamedFSCARef",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "109",
+    "range" : "112",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6608,42 +6450,42 @@
       "IRI-based" : "eudamedFSCARef",
       "en" : "EUDAMED FSCA reference"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Reference identifier of the FSCA in EUDAMED."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "108"
-  }, {
-    "range" : "62",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "110"
-  }, {
-    "range" : "61",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "111"
   }, {
-    "range" : "62",
-    "domain" : "63",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "112"
-  }, {
-    "range" : "61",
-    "domain" : "63",
+    "range" : "65",
+    "domain" : "67",
     "attributes" : [ "anonymous", "object" ],
     "id" : "113"
   }, {
-    "range" : "68",
-    "domain" : "63",
+    "range" : "64",
+    "domain" : "67",
     "attributes" : [ "anonymous", "object" ],
     "id" : "114"
   }, {
+    "range" : "65",
+    "domain" : "66",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "115"
+  }, {
+    "range" : "64",
+    "domain" : "66",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "116"
+  }, {
+    "range" : "71",
+    "domain" : "66",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "117"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasDeviceType",
-    "inverse" : "115",
+    "inverse" : "118",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "74",
+    "range" : "77",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6663,21 +6505,21 @@
       "en" : "has device type"
     },
     "superproperty" : [ "0" ],
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Relates a medical device to its device type."
     },
     "attributes" : [ "object" ],
     "id" : "2"
   }, {
-    "range" : "67",
-    "domain" : "63",
+    "range" : "70",
+    "domain" : "66",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "116"
+    "id" : "119"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#eudamedIncidentRef",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "118",
+    "range" : "121",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6696,16 +6538,16 @@
       "IRI-based" : "eudamedIncidentRef",
       "en" : "EUDAMED incident reference"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Reference identifier of the incident in EUDAMED."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "117"
+    "id" : "120"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#udiDI",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "120",
+    "range" : "123",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6724,16 +6566,16 @@
       "IRI-based" : "udiDI",
       "en" : "UDI-DI"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Unique Device Identifier - Device Identifier of the medical device."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "119"
+    "id" : "122"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#incidentId",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "122",
+    "range" : "125",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6752,16 +6594,16 @@
       "IRI-based" : "incidentId",
       "en" : "incident ID"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Identifier of the incident in the source dataset."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "121"
+    "id" : "124"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isStatusOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "8",
+    "range" : "11",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6780,16 +6622,16 @@
       "IRI-based" : "isStatusOf",
       "en" : "is status of"
     },
-    "domain" : "124",
+    "domain" : "127",
     "comment" : {
       "en" : "Relates a status to a field safety corrective action."
     },
     "attributes" : [ "object" ],
-    "id" : "123"
+    "id" : "126"
   }, {
     "iri" : "https://schema.org/legalName",
     "baseIri" : "https://schema.org",
-    "range" : "126",
+    "range" : "129",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6808,22 +6650,22 @@
       "IRI-based" : "legalName",
       "en" : "legal name"
     },
-    "domain" : "34",
+    "domain" : "37",
     "comment" : {
       "en" : "Official legal name of an organization."
     },
     "attributes" : [ "external", "datatype", "functional" ],
-    "id" : "125"
+    "id" : "128"
   }, {
-    "range" : "66",
-    "domain" : "63",
+    "range" : "69",
+    "domain" : "66",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "127"
+    "id" : "130"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasRiskClass",
-    "inverse" : "29",
+    "inverse" : "30",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "30",
+    "range" : "31",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6842,22 +6684,22 @@
       "IRI-based" : "hasRiskClass",
       "en" : "has risk class"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Relates a medical device to its regulatory risk class."
     },
     "attributes" : [ "object" ],
-    "id" : "128"
+    "id" : "131"
   }, {
-    "range" : "64",
-    "domain" : "63",
+    "range" : "67",
+    "domain" : "66",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "129"
+    "id" : "132"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasStatus",
-    "inverse" : "123",
+    "inverse" : "126",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "124",
+    "range" : "127",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6876,46 +6718,46 @@
       "IRI-based" : "hasStatus",
       "en" : "has status"
     },
-    "domain" : "8",
+    "domain" : "11",
     "comment" : {
       "en" : "Relates a field safety corrective action to its status."
     },
     "attributes" : [ "functional", "object" ],
-    "id" : "130"
-  }, {
-    "range" : "48",
-    "domain" : "63",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "131"
-  }, {
-    "range" : "62",
-    "domain" : "36",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "132"
-  }, {
-    "range" : "61",
-    "domain" : "36",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "133"
   }, {
-    "range" : "68",
-    "domain" : "36",
+    "range" : "51",
+    "domain" : "66",
     "attributes" : [ "anonymous", "object" ],
     "id" : "134"
   }, {
-    "range" : "67",
-    "domain" : "36",
+    "range" : "65",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "135"
   }, {
     "range" : "64",
-    "domain" : "36",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
+    "range" : "71",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "137"
+  }, {
+    "range" : "70",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "138"
+  }, {
+    "range" : "67",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "139"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#manufacturerId",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "138",
+    "range" : "141",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6934,22 +6776,22 @@
       "IRI-based" : "manufacturerId",
       "en" : "manufacturer ID"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Identifier of the manufacturer in the source dataset."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "137"
+    "id" : "140"
   }, {
-    "range" : "48",
-    "domain" : "36",
+    "range" : "51",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
-    "id" : "139"
+    "id" : "142"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasRiskSeverity",
-    "inverse" : "88",
+    "inverse" : "91",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "87",
+    "range" : "90",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6968,55 +6810,27 @@
       "IRI-based" : "hasRiskSeverity",
       "en" : "has risk severity"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Relates a risk to its severity level."
     },
     "attributes" : [ "object" ],
-    "id" : "140"
+    "id" : "143"
   }, {
-    "range" : "66",
-    "domain" : "36",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "141"
-  }, {
-    "range" : "7",
-    "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "142"
-  }, {
-    "range" : "19",
-    "domain" : "16",
+    "range" : "69",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "144"
   }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#countriesAffected",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "146",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "countriesAffected",
-      "en" : "countries affected"
-    },
-    "domain" : "8",
-    "comment" : {
-      "en" : "Textual description of the countries or area affected by the FSCA."
-    },
-    "attributes" : [ "datatype", "functional" ],
+    "range" : "10",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "145"
+  }, {
+    "range" : "22",
+    "domain" : "19",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "146"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -7039,16 +6853,44 @@
       "IRI-based" : "correctiveActionTaken",
       "en" : "corrective action taken"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Indicates whether a corrective action was taken for the incident."
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "147"
   }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#countriesAffected",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "150",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "countriesAffected",
+      "en" : "countries affected"
+    },
+    "domain" : "11",
+    "comment" : {
+      "en" : "Textual description of the countries or area affected by the FSCA."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "149"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isManufacturerOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "24",
+    "range" : "27",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7067,16 +6909,16 @@
       "IRI-based" : "isManufacturerOf",
       "en" : "is manufacturer of"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Relates a manufacturer to a medical device produced by it."
     },
     "attributes" : [ "object" ],
-    "id" : "32"
+    "id" : "35"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#deviceName",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "150",
+    "range" : "152",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7095,16 +6937,16 @@
       "IRI-based" : "deviceName",
       "en" : "device name"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Commercial or descriptive name of the medical device."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "149"
+    "id" : "151"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#reportedInCountry",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "57",
+    "range" : "60",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7123,41 +6965,41 @@
       "IRI-based" : "reportedInCountry",
       "en" : "reported in country"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Relates an incident to the country where it was reported."
     },
     "attributes" : [ "object" ],
-    "id" : "58"
+    "id" : "61"
   }, {
-    "range" : "7",
-    "domain" : "10",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "151"
-  }, {
-    "range" : "14",
-    "domain" : "10",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "152"
-  }, {
-    "range" : "7",
-    "domain" : "39",
+    "range" : "10",
+    "domain" : "13",
     "attributes" : [ "anonymous", "object" ],
     "id" : "153"
   }, {
-    "range" : "14",
-    "domain" : "39",
+    "range" : "17",
+    "domain" : "13",
     "attributes" : [ "anonymous", "object" ],
     "id" : "154"
   }, {
-    "range" : "68",
-    "domain" : "62",
+    "range" : "10",
+    "domain" : "42",
     "attributes" : [ "anonymous", "object" ],
     "id" : "155"
   }, {
+    "range" : "17",
+    "domain" : "42",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "156"
+  }, {
+    "range" : "71",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "157"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#locatedInCountry",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "57",
+    "range" : "60",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7176,31 +7018,31 @@
       "IRI-based" : "locatedInCountry",
       "en" : "located in country"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Relates a manufacturer to the country where it is located."
     },
     "attributes" : [ "object" ],
-    "id" : "156"
-  }, {
-    "range" : "67",
-    "domain" : "62",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "157"
-  }, {
-    "range" : "39",
-    "domain" : "10",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "158"
   }, {
-    "range" : "68",
-    "domain" : "67",
+    "range" : "70",
+    "domain" : "65",
     "attributes" : [ "anonymous", "object" ],
     "id" : "159"
   }, {
+    "range" : "42",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "160"
+  }, {
+    "range" : "71",
+    "domain" : "70",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "161"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#reportedBy",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "5",
+    "range" : "8",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7219,27 +7061,27 @@
       "IRI-based" : "reportedBy",
       "en" : "reported by"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Relates an incident to the manufacturer that reported it."
     },
     "attributes" : [ "object" ],
-    "id" : "160"
-  }, {
-    "range" : "68",
-    "domain" : "61",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "161"
-  }, {
-    "range" : "67",
-    "domain" : "61",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "162"
   }, {
+    "range" : "71",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "163"
+  }, {
+    "range" : "70",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "164"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasCompetentAuthority",
-    "inverse" : "3",
+    "inverse" : "6",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "4",
+    "range" : "7",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7258,62 +7100,62 @@
       "IRI-based" : "hasCompetentAuthority",
       "en" : "has competent authority"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Relates a manufacturer to its competent authority."
     },
     "attributes" : [ "object" ],
-    "id" : "163"
-  }, {
-    "range" : "62",
-    "domain" : "61",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "164"
-  }, {
-    "range" : "62",
-    "domain" : "48",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "165"
   }, {
-    "range" : "61",
-    "domain" : "48",
+    "range" : "65",
+    "domain" : "64",
     "attributes" : [ "anonymous", "object" ],
     "id" : "166"
   }, {
-    "range" : "68",
-    "domain" : "48",
+    "range" : "65",
+    "domain" : "51",
     "attributes" : [ "anonymous", "object" ],
     "id" : "167"
   }, {
-    "range" : "67",
-    "domain" : "48",
+    "range" : "64",
+    "domain" : "51",
     "attributes" : [ "anonymous", "object" ],
     "id" : "168"
   }, {
-    "range" : "62",
-    "domain" : "66",
+    "range" : "71",
+    "domain" : "51",
     "attributes" : [ "anonymous", "object" ],
     "id" : "169"
   }, {
-    "range" : "61",
-    "domain" : "66",
+    "range" : "70",
+    "domain" : "51",
     "attributes" : [ "anonymous", "object" ],
     "id" : "170"
   }, {
-    "range" : "68",
-    "domain" : "66",
+    "range" : "65",
+    "domain" : "69",
     "attributes" : [ "anonymous", "object" ],
     "id" : "171"
   }, {
-    "range" : "67",
-    "domain" : "66",
+    "range" : "64",
+    "domain" : "69",
     "attributes" : [ "anonymous", "object" ],
     "id" : "172"
   }, {
+    "range" : "71",
+    "domain" : "69",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "173"
+  }, {
+    "range" : "70",
+    "domain" : "69",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "174"
+  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isLocationCountryOf",
-    "inverse" : "156",
+    "inverse" : "158",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "5",
+    "range" : "8",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7332,45 +7174,17 @@
       "IRI-based" : "isLocationCountryOf",
       "en" : "is location country of"
     },
-    "domain" : "57",
+    "domain" : "60",
     "comment" : {
       "en" : "Relates a country to a manufacturer located in it."
     },
     "attributes" : [ "object" ],
-    "id" : "175"
-  }, {
-    "iri" : "http://purl.org/dc/terms/description",
-    "baseIri" : "http://purl.org/dc/terms",
-    "range" : "177",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "description",
-      "en" : "description"
-    },
-    "domain" : "143",
-    "comment" : {
-      "en" : "Textual description of an incident, risk or FSCA."
-    },
-    "attributes" : [ "external", "datatype", "functional" ],
     "id" : "176"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isReporterOf",
-    "inverse" : "160",
+    "inverse" : "162",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "17",
+    "range" : "20",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7389,50 +7203,50 @@
       "IRI-based" : "isReporterOf",
       "en" : "is reporter of"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Relates a manufacturer to an incident that it reported."
     },
     "attributes" : [ "object" ],
     "id" : "179"
   }, {
-    "range" : "26",
-    "domain" : "66",
+    "range" : "29",
+    "domain" : "69",
     "attributes" : [ "anonymous", "object" ],
     "id" : "181"
   }, {
-    "range" : "26",
-    "domain" : "65",
+    "range" : "29",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "182"
   }, {
-    "range" : "26",
-    "domain" : "68",
+    "range" : "29",
+    "domain" : "71",
     "attributes" : [ "anonymous", "object" ],
     "id" : "183"
   }, {
-    "range" : "26",
-    "domain" : "67",
+    "range" : "29",
+    "domain" : "70",
     "attributes" : [ "anonymous", "object" ],
     "id" : "184"
   }, {
-    "range" : "26",
-    "domain" : "48",
+    "range" : "29",
+    "domain" : "51",
     "attributes" : [ "anonymous", "object" ],
     "id" : "185"
   }, {
-    "range" : "26",
-    "domain" : "64",
+    "range" : "29",
+    "domain" : "67",
     "attributes" : [ "anonymous", "object" ],
     "id" : "186"
   }, {
-    "range" : "26",
-    "domain" : "63",
+    "range" : "29",
+    "domain" : "66",
     "attributes" : [ "anonymous", "object" ],
     "id" : "187"
   }, {
-    "range" : "64",
-    "domain" : "65",
+    "range" : "67",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "188"
   }, {
@@ -7457,67 +7271,67 @@
       "IRI-based" : "patientSex",
       "en" : "patient sex"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Sex of the patient involved in the incident."
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "189"
   }, {
-    "range" : "66",
-    "domain" : "65",
+    "range" : "69",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "191"
   }, {
-    "range" : "48",
-    "domain" : "65",
+    "range" : "51",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "192"
   }, {
-    "range" : "61",
-    "domain" : "65",
+    "range" : "64",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "193"
   }, {
-    "range" : "62",
-    "domain" : "65",
+    "range" : "65",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "194"
   }, {
-    "range" : "67",
-    "domain" : "65",
+    "range" : "70",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "195"
   }, {
-    "range" : "68",
-    "domain" : "65",
+    "range" : "71",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "196"
   }, {
-    "range" : "63",
-    "domain" : "36",
+    "range" : "66",
+    "domain" : "39",
     "attributes" : [ "anonymous", "object" ],
     "id" : "197"
   }, {
-    "range" : "36",
-    "domain" : "65",
+    "range" : "39",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "198"
   }, {
-    "range" : "63",
-    "domain" : "65",
+    "range" : "66",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "199"
   }, {
-    "range" : "26",
-    "domain" : "62",
+    "range" : "29",
+    "domain" : "65",
     "attributes" : [ "anonymous", "object" ],
     "id" : "200"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasRisk",
-    "inverse" : "25",
+    "inverse" : "28",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "26",
+    "range" : "29",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7536,21 +7350,21 @@
       "IRI-based" : "hasRisk",
       "en" : "has risk"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Relates an incident to an identified risk."
     },
     "attributes" : [ "functional", "object" ],
     "id" : "201"
   }, {
-    "range" : "26",
-    "domain" : "61",
+    "range" : "29",
+    "domain" : "64",
     "attributes" : [ "anonymous", "object" ],
     "id" : "202"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isDeviceTypeOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "24",
+    "range" : "27",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7569,12 +7383,12 @@
       "IRI-based" : "isDeviceTypeOf",
       "en" : "is device type of"
     },
-    "domain" : "74",
+    "domain" : "77",
     "comment" : {
       "en" : "Relates a device type to a medical device classified under it."
     },
     "attributes" : [ "object" ],
-    "id" : "115"
+    "id" : "118"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#reportDate",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -7597,7 +7411,7 @@
       "IRI-based" : "reportDate",
       "en" : "report date"
     },
-    "domain" : "17",
+    "domain" : "20",
     "comment" : {
       "en" : "Date when the incident was reported."
     },
@@ -7606,7 +7420,7 @@
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isRegulatoryFrameworkOf",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "24",
+    "range" : "27",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7625,17 +7439,17 @@
       "IRI-based" : "isRegulatoryFrameworkOf",
       "en" : "is regulatory framework of"
     },
-    "domain" : "43",
+    "domain" : "46",
     "comment" : {
       "en" : "Relates a regulatory framework to a medical device governed by it."
     },
     "attributes" : [ "object" ],
-    "id" : "77"
+    "id" : "80"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#hasProbability",
-    "inverse" : "52",
+    "inverse" : "55",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "53",
+    "range" : "56",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7654,7 +7468,7 @@
       "IRI-based" : "hasProbability",
       "en" : "has probability"
     },
-    "domain" : "26",
+    "domain" : "29",
     "comment" : {
       "en" : "Relates a risk to its probability level."
     },
@@ -7663,7 +7477,7 @@
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isActive",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "174",
+    "range" : "177",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7682,7 +7496,7 @@
       "IRI-based" : "isActive",
       "en" : "is active"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Indicates whether the device is active."
     },
@@ -7710,7 +7524,7 @@
       "IRI-based" : "deviceId",
       "en" : "device ID"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Identifier of the medical device in the source dataset."
     },
@@ -7738,7 +7552,7 @@
       "IRI-based" : "authorizationNumber",
       "en" : "authorization number"
     },
-    "domain" : "5",
+    "domain" : "8",
     "comment" : {
       "en" : "Authorization number assigned to a manufacturer."
     },
@@ -7747,7 +7561,7 @@
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isReusable",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "173",
+    "range" : "175",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -7766,7 +7580,7 @@
       "IRI-based" : "isReusable",
       "en" : "is reusable"
     },
-    "domain" : "24",
+    "domain" : "27",
     "comment" : {
       "en" : "Indicates whether the device is reusable."
     },

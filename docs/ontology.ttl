@@ -10,7 +10,6 @@
                                                                    owl:versionIRI <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> ;
                                                                    <http://purl.org/dc/terms/created> "2026-04-13"^^xsd:date ;
                                                                    <http://purl.org/dc/terms/creator> "angel.sandoval" ;
-                                                                   <http://purl.org/dc/terms/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions." ;
                                                                    <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" ;
                                                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" ;
                                                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^xsd:anyURI ;
@@ -55,7 +54,11 @@
 
 
 ###  http://purl.org/dc/terms/description
-<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty ;
+                                       <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
+                                       <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
+                                       rdfs:comment "Textual description of an incident, risk or FSCA."@en ;
+                                       rdfs:label "description"@en .
 
 
 ###  http://purl.org/dc/terms/title
@@ -442,17 +445,6 @@ xsd:date rdf:type rdfs:Datatype ;
 #    Data properties
 #################################################################
 
-###  http://purl.org/dc/terms/description
-<http://purl.org/dc/terms/description> rdf:type owl:DatatypeProperty ,
-                                                owl:FunctionalProperty ;
-                                       rdfs:domain [ rdf:type owl:Class ;
-                                                     owl:unionOf ( :FSCA
-                                                                   :Incident
-                                                                   :Risk
-                                                                 )
-                                                   ] .
-
-
 ###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate
 :actionDate rdf:type owl:DatatypeProperty ;
             rdfs:subPropertyOf owl:topDataProperty ;
@@ -804,6 +796,18 @@ xsd:date rdf:type rdfs:Datatype ;
        <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
        rdfs:comment "Unique Device Identifier - Device Identifier of the medical device."@en ;
        rdfs:label "UDI-DI"@en .
+
+
+###  https://schema.org/description
+<https://schema.org/description> rdf:type owl:DatatypeProperty ,
+                                          owl:FunctionalProperty ;
+                                 rdfs:domain [ rdf:type owl:Class ;
+                                               owl:unionOf ( :FSCA
+                                                             :Incident
+                                                             :Risk
+                                                           )
+                                             ] ;
+                                 rdfs:range xsd:string .
 
 
 ###  https://schema.org/email
@@ -1194,6 +1198,11 @@ xsd:date rdf:type rdfs:Datatype ;
 #################################################################
 #    Individuals
 #################################################################
+
+###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> rdf:type owl:NamedIndividual ;
+                                                                  <https://schema.org/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions." .
+
 
 ###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice
 :ActiveDevice rdf:type owl:NamedIndividual ,
@@ -2074,9 +2083,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000001" ;
                                                                                :fscaId "FSCA-001" ;
                                                                                :scope "All HeartMate 3 LVAD units implanted since 2020" ;
+                                                                               <https://schema.org/description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-001 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-001"@en .
 
@@ -2092,9 +2101,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000002" ;
                                                                                :fscaId "FSCA-002" ;
                                                                                :scope "Micra AV lots manufactured between 2022-09 and 2023-03" ;
+                                                                               <https://schema.org/description> "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-002 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-002"@en .
 
@@ -2110,9 +2119,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000003" ;
                                                                                :fscaId "FSCA-003" ;
                                                                                :scope "Portico THV sizes 23mm and 25mm from lots before 2023-11" ;
+                                                                               <https://schema.org/description> "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-003 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-003"@en .
 
@@ -2127,9 +2136,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000004" ;
                                                                                :fscaId "FSCA-004" ;
                                                                                :scope "All ACUITY X4 quadripolar LV leads" ;
+                                                                               <https://schema.org/description> "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-004 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-004"@en .
 
@@ -2145,9 +2154,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000005" ;
                                                                                :fscaId "FSCA-005" ;
                                                                                :scope "Persona Knee tibial inserts with lot numbers PN-2019-* to PN-2021-*" ;
+                                                                               <https://schema.org/description> "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-005 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-005"@en .
 
@@ -2162,9 +2171,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000006" ;
                                                                                :fscaId "FSCA-006" ;
                                                                                :scope "TRITON Total Hip ceramic-on-ceramic 28mm heads from lots TH-2020-* and TH-2021-*" ;
+                                                                               <https://schema.org/description> "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-006 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-006"@en .
 
@@ -2180,9 +2189,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000007" ;
                                                                                :fscaId "FSCA-007" ;
                                                                                :scope "All Viva CRT-D devices" ;
+                                                                               <https://schema.org/description> "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-007 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-007"@en .
 
@@ -2198,9 +2207,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000008" ;
                                                                                :fscaId "FSCA-008" ;
                                                                                :scope "ATERA ventilators with software version 2.1.3" ;
+                                                                               <https://schema.org/description> "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-008 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-008"@en .
 
@@ -2216,9 +2225,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000009" ;
                                                                                :fscaId "FSCA-009" ;
                                                                                :scope "All cobas e 801 immunoassay analysers" ;
+                                                                               <https://schema.org/description> "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-009 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-009"@en .
 
@@ -2233,9 +2242,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000010" ;
                                                                                :fscaId "FSCA-010" ;
                                                                                :scope "cobas SARS-CoV-2 RT-PCR reagent lot numbers CV-2024-0312 to CV-2024-0318" ;
+                                                                               <https://schema.org/description> "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-010 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-010"@en .
 
@@ -2250,9 +2259,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000011" ;
                                                                                :fscaId "FSCA-011" ;
                                                                                :scope "All OPTIGA CGM sensors from manufacturing site GE-SGP-2" ;
+                                                                               <https://schema.org/description> "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-011 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-011"@en .
 
@@ -2268,9 +2277,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000012" ;
                                                                                :fscaId "FSCA-012" ;
                                                                                :scope "Plum 360 infusion pumps with drug library version 4.2.1" ;
+                                                                               <https://schema.org/description> "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-012 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-012"@en .
 
@@ -2285,9 +2294,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000013" ;
                                                                                :fscaId "FSCA-013" ;
                                                                                :scope "All HeartMate 3 LVAD units with outflow graft lot OG-2022-*" ;
+                                                                               <https://schema.org/description> "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-013 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-013"@en .
 
@@ -2303,9 +2312,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000014" ;
                                                                                :fscaId "FSCA-014" ;
                                                                                :scope "All Iluvien intravitreal implants" ;
+                                                                               <https://schema.org/description> "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-014 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-014"@en .
 
@@ -2320,9 +2329,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                                :eudamedFSCARef "EU-FSCA-2024-000015" ;
                                                                                :fscaId "FSCA-015" ;
                                                                                :scope "All 5008S hemodialysis machines with network connectivity module v2.x" ;
+                                                                               <https://schema.org/description> "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities." ;
                                                                                <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                                <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                               <http://purl.org/dc/terms/description> "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities." ;
                                                                                rdfs:comment "FSCA instance for record FSCA-015 from the CSV dataset."@en ;
                                                                                rdfs:label "FSCA-015"@en .
 
@@ -2364,9 +2373,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "58"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-01-15"^^xsd:date ;
+                                                                              <https://schema.org/description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." ;
                                                                               rdfs:comment "Incident instance for record INC-001 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-001"@en .
 
@@ -2388,9 +2397,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "72"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-02-03"^^xsd:date ;
+                                                                              <https://schema.org/description> "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification." ;
                                                                               rdfs:comment "Incident instance for record INC-002 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-002"@en .
 
@@ -2412,9 +2421,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "67"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-02-20"^^xsd:date ;
+                                                                              <https://schema.org/description> "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure." ;
                                                                               rdfs:comment "Incident instance for record INC-003 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-003"@en .
 
@@ -2435,9 +2444,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "55"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-03-05"^^xsd:date ;
+                                                                              <https://schema.org/description> "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis." ;
                                                                               rdfs:comment "Incident instance for record INC-004 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-004"@en .
 
@@ -2459,9 +2468,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "63"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-03-18"^^xsd:date ;
+                                                                              <https://schema.org/description> "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning." ;
                                                                               rdfs:comment "Incident instance for record INC-005 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-005"@en .
 
@@ -2480,9 +2489,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-006" ;
                                                                               :outcome "Device malfunction - complete system failure" ;
                                                                               :reportDate "2024-04-02"^^xsd:date ;
+                                                                              <https://schema.org/description> "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete." ;
                                                                               rdfs:comment "Incident instance for record INC-006 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-006"@en .
 
@@ -2504,9 +2513,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "70"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-04-14"^^xsd:date ;
+                                                                              <https://schema.org/description> "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery." ;
                                                                               rdfs:comment "Incident instance for record INC-007 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-007"@en .
 
@@ -2528,9 +2537,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "65"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-04-28"^^xsd:date ;
+                                                                              <https://schema.org/description> "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI." ;
                                                                               rdfs:comment "Incident instance for record INC-008 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-008"@en .
 
@@ -2552,9 +2561,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "68"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-05-06"^^xsd:date ;
+                                                                              <https://schema.org/description> "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope." ;
                                                                               rdfs:comment "Incident instance for record INC-009 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-009"@en .
 
@@ -2574,9 +2583,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-010" ;
                                                                               :outcome "Device malfunction - incorrect FiO2 delivery" ;
                                                                               :reportDate "2024-05-20"^^xsd:date ;
+                                                                              <https://schema.org/description> "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected." ;
                                                                               rdfs:comment "Incident instance for record INC-010 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-010"@en .
 
@@ -2596,9 +2605,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-011" ;
                                                                               :outcome "Diagnostic error - false positive TSH results" ;
                                                                               :reportDate "2024-06-03"^^xsd:date ;
+                                                                              <https://schema.org/description> "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference." ;
                                                                               rdfs:comment "Incident instance for record INC-011 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-011"@en .
 
@@ -2618,9 +2627,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-012" ;
                                                                               :outcome "Diagnostic error - false negative SARS-CoV-2" ;
                                                                               :reportDate "2024-06-15"^^xsd:date ;
+                                                                              <https://schema.org/description> "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue." ;
                                                                               rdfs:comment "Incident instance for record INC-012 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-012"@en .
 
@@ -2639,9 +2648,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-013" ;
                                                                               :outcome "Diagnostic error - false negative HIV" ;
                                                                               :reportDate "2024-07-01"^^xsd:date ;
+                                                                              <https://schema.org/description> "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window." ;
                                                                               rdfs:comment "Incident instance for record INC-013 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-013"@en .
 
@@ -2663,9 +2672,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "45"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-07-18"^^xsd:date ;
+                                                                              <https://schema.org/description> "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration." ;
                                                                               rdfs:comment "Incident instance for record INC-014 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-014"@en .
 
@@ -2687,9 +2696,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "81"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-08-05"^^xsd:date ;
+                                                                              <https://schema.org/description> "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1." ;
                                                                               rdfs:comment "Incident instance for record INC-015 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-015"@en .
 
@@ -2711,9 +2720,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "52"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-08-20"^^xsd:date ;
+                                                                              <https://schema.org/description> "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT." ;
                                                                               rdfs:comment "Incident instance for record INC-016 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-016"@en .
 
@@ -2735,9 +2744,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "54"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-09-02"^^xsd:date ;
+                                                                              <https://schema.org/description> "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture." ;
                                                                               rdfs:comment "Incident instance for record INC-017 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-017"@en .
 
@@ -2757,9 +2766,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :incidentId "INC-018" ;
                                                                               :outcome "Cybersecurity incident - unauthorised access" ;
                                                                               :reportDate "2024-09-15"^^xsd:date ;
+                                                                              <https://schema.org/description> "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration." ;
                                                                               rdfs:comment "Incident instance for record INC-018 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-018"@en .
 
@@ -2780,9 +2789,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "71"^^xsd:int ;
                                                                               :patientSex "Male" ;
                                                                               :reportDate "2024-10-01"^^xsd:date ;
+                                                                              <https://schema.org/description> "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue." ;
                                                                               rdfs:comment "Incident instance for record INC-019 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-019"@en .
 
@@ -2803,9 +2812,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :patientAge "38"^^xsd:int ;
                                                                               :patientSex "Female" ;
                                                                               :reportDate "2024-10-14"^^xsd:date ;
+                                                                              <https://schema.org/description> "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan." ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan." ;
                                                                               rdfs:comment "Incident instance for record INC-020 from the CSV dataset."@en ;
                                                                               rdfs:label "INC-020"@en .
 
@@ -3100,9 +3109,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0101" ;
                                                                               :riskId "RSK-001" ;
                                                                               :riskName "Device failure - electrical" ;
+                                                                              <https://schema.org/description> "Complete loss of electrical function leading to device shutdown" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Complete loss of electrical function leading to device shutdown" ;
                                                                               rdfs:comment "Risk instance for Device failure - electrical from the CSV dataset."@en ;
                                                                               rdfs:label "Device failure - electrical"@en .
 
@@ -3117,9 +3126,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0102" ;
                                                                               :riskId "RSK-002" ;
                                                                               :riskName "Device failure - mechanical" ;
+                                                                              <https://schema.org/description> "Structural failure of mechanical components under physiological load" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Structural failure of mechanical components under physiological load" ;
                                                                               rdfs:comment "Risk instance for Device failure - mechanical from the CSV dataset."@en ;
                                                                               rdfs:label "Device failure - mechanical"@en .
 
@@ -3134,9 +3143,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0201" ;
                                                                               :riskId "RSK-003" ;
                                                                               :riskName "Thrombosis - device-related" ;
+                                                                              <https://schema.org/description> "Thrombus formation on device surface causing embolic events" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Thrombus formation on device surface causing embolic events" ;
                                                                               rdfs:comment "Risk instance for Thrombosis - device-related from the CSV dataset."@en ;
                                                                               rdfs:label "Thrombosis - device-related"@en .
 
@@ -3151,9 +3160,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0202" ;
                                                                               :riskId "RSK-004" ;
                                                                               :riskName "Hemolysis - pump-induced" ;
+                                                                              <https://schema.org/description> "Mechanical destruction of red blood cells by pump mechanism" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Mechanical destruction of red blood cells by pump mechanism" ;
                                                                               rdfs:comment "Risk instance for Hemolysis - pump-induced from the CSV dataset."@en ;
                                                                               rdfs:label "Hemolysis - pump-induced"@en .
 
@@ -3168,9 +3177,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0301" ;
                                                                               :riskId "RSK-005" ;
                                                                               :riskName "Device migration - implant" ;
+                                                                              <https://schema.org/description> "Unintended displacement of implant from intended anatomical position" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Unintended displacement of implant from intended anatomical position" ;
                                                                               rdfs:comment "Risk instance for Device migration - implant from the CSV dataset."@en ;
                                                                               rdfs:label "Device migration - implant"@en .
 
@@ -3185,9 +3194,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0302" ;
                                                                               :riskId "RSK-006" ;
                                                                               :riskName "Lead dislodgement" ;
+                                                                              <https://schema.org/description> "Cardiac lead displacement requiring repositioning or replacement" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Cardiac lead displacement requiring repositioning or replacement" ;
                                                                               rdfs:comment "Risk instance for Lead dislodgement from the CSV dataset."@en ;
                                                                               rdfs:label "Lead dislodgement"@en .
 
@@ -3202,9 +3211,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0401" ;
                                                                               :riskId "RSK-007" ;
                                                                               :riskName "Infection - device-related" ;
+                                                                              <https://schema.org/description> "Device-related infection at implantation site or systemic sepsis" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Device-related infection at implantation site or systemic sepsis" ;
                                                                               rdfs:comment "Risk instance for Infection - device-related from the CSV dataset."@en ;
                                                                               rdfs:label "Infection - device-related"@en .
 
@@ -3219,9 +3228,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0402" ;
                                                                               :riskId "RSK-008" ;
                                                                               :riskName "Biofilm formation" ;
+                                                                              <https://schema.org/description> "Bacterial biofilm accumulation on implant surface resistant to antibiotics" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Bacterial biofilm accumulation on implant surface resistant to antibiotics" ;
                                                                               rdfs:comment "Risk instance for Biofilm formation from the CSV dataset."@en ;
                                                                               rdfs:label "Biofilm formation"@en .
 
@@ -3236,9 +3245,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0501" ;
                                                                               :riskId "RSK-009" ;
                                                                               :riskName "Battery depletion - premature" ;
+                                                                              <https://schema.org/description> "Battery end-of-life earlier than specified, risking therapy interruption" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Battery end-of-life earlier than specified, risking therapy interruption" ;
                                                                               rdfs:comment "Risk instance for Battery depletion - premature from the CSV dataset."@en ;
                                                                               rdfs:label "Battery depletion - premature"@en .
 
@@ -3253,9 +3262,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0502" ;
                                                                               :riskId "RSK-010" ;
                                                                               :riskName "Software malfunction" ;
+                                                                              <https://schema.org/description> "Software bug causing incorrect dosing, alarming, or therapy delivery" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Software bug causing incorrect dosing, alarming, or therapy delivery" ;
                                                                               rdfs:comment "Risk instance for Software malfunction from the CSV dataset."@en ;
                                                                               rdfs:label "Software malfunction"@en .
 
@@ -3270,9 +3279,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0601" ;
                                                                               :riskId "RSK-011" ;
                                                                               :riskName "Radiation overdose" ;
+                                                                              <https://schema.org/description> "Unintended ionising radiation exposure exceeding therapeutic dose" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Unintended ionising radiation exposure exceeding therapeutic dose" ;
                                                                               rdfs:comment "Risk instance for Radiation overdose from the CSV dataset."@en ;
                                                                               rdfs:label "Radiation overdose"@en .
 
@@ -3287,9 +3296,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0701" ;
                                                                               :riskId "RSK-012" ;
                                                                               :riskName "Metallic artifact - MRI" ;
+                                                                              <https://schema.org/description> "Metallic implant causing MRI image artifacts compromising diagnostics" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Metallic implant causing MRI image artifacts compromising diagnostics" ;
                                                                               rdfs:comment "Risk instance for Metallic artifact - MRI from the CSV dataset."@en ;
                                                                               rdfs:label "Metallic artifact - MRI"@en .
 
@@ -3304,9 +3313,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "A0702" ;
                                                                               :riskId "RSK-013" ;
                                                                               :riskName "Electromagnetic interference" ;
+                                                                              <https://schema.org/description> "External EMI affecting pacemaker/ICD sensing and pacing functions" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "External EMI affecting pacemaker/ICD sensing and pacing functions" ;
                                                                               rdfs:comment "Risk instance for Electromagnetic interference from the CSV dataset."@en ;
                                                                               rdfs:label "Electromagnetic interference"@en .
 
@@ -3321,9 +3330,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "B0101" ;
                                                                               :riskId "RSK-014" ;
                                                                               :riskName "False positive result" ;
+                                                                              <https://schema.org/description> "IVD test returns positive result in absence of target condition" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "IVD test returns positive result in absence of target condition" ;
                                                                               rdfs:comment "Risk instance for False positive result from the CSV dataset."@en ;
                                                                               rdfs:label "False positive result"@en .
 
@@ -3338,9 +3347,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "B0102" ;
                                                                               :riskId "RSK-015" ;
                                                                               :riskName "False negative result" ;
+                                                                              <https://schema.org/description> "IVD test fails to detect target condition in affected individual" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "IVD test fails to detect target condition in affected individual" ;
                                                                               rdfs:comment "Risk instance for False negative result from the CSV dataset."@en ;
                                                                               rdfs:label "False negative result"@en .
 
@@ -3355,9 +3364,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "B0201" ;
                                                                               :riskId "RSK-016" ;
                                                                               :riskName "Cross-reactivity" ;
+                                                                              <https://schema.org/description> "Reagent reacts with non-target analyte producing incorrect result" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Reagent reacts with non-target analyte producing incorrect result" ;
                                                                               rdfs:comment "Risk instance for Cross-reactivity from the CSV dataset."@en ;
                                                                               rdfs:label "Cross-reactivity"@en .
 
@@ -3372,9 +3381,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "B0301" ;
                                                                               :riskId "RSK-017" ;
                                                                               :riskName "Contamination - reagent" ;
+                                                                              <https://schema.org/description> "Reagent lot contamination leading to systematic diagnostic errors" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Reagent lot contamination leading to systematic diagnostic errors" ;
                                                                               rdfs:comment "Risk instance for Contamination - reagent from the CSV dataset."@en ;
                                                                               rdfs:label "Contamination - reagent"@en .
 
@@ -3389,9 +3398,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "B0401" ;
                                                                               :riskId "RSK-018" ;
                                                                               :riskName "Cybersecurity vulnerability" ;
+                                                                              <https://schema.org/description> "Exploitable software vulnerability enabling unauthorized device access" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Exploitable software vulnerability enabling unauthorized device access" ;
                                                                               rdfs:comment "Risk instance for Cybersecurity vulnerability from the CSV dataset."@en ;
                                                                               rdfs:label "Cybersecurity vulnerability"@en .
 
@@ -3406,9 +3415,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "C0101" ;
                                                                               :riskId "RSK-019" ;
                                                                               :riskName "Wear debris - joint implant" ;
+                                                                              <https://schema.org/description> "Particulate debris from bearing surfaces causing adverse tissue reaction" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Particulate debris from bearing surfaces causing adverse tissue reaction" ;
                                                                               rdfs:comment "Risk instance for Wear debris - joint implant from the CSV dataset."@en ;
                                                                               rdfs:label "Wear debris - joint implant"@en .
 
@@ -3423,9 +3432,9 @@ xsd:date rdf:type rdfs:Datatype ;
                                                                               :imdrfCode "C0201" ;
                                                                               :riskId "RSK-020" ;
                                                                               :riskName "Corrosion - metallic implant" ;
+                                                                              <https://schema.org/description> "Metallic ion release from corrosion causing local or systemic toxicity" ;
                                                                               <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                                                               <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                                                              <http://purl.org/dc/terms/description> "Metallic ion release from corrosion causing local or systemic toxicity" ;
                                                                               rdfs:comment "Risk instance for Corrosion - metallic implant from the CSV dataset."@en ;
                                                                               rdfs:label "Corrosion - metallic implant"@en .
 
@@ -3476,12 +3485,6 @@ xsd:date rdf:type rdfs:Datatype ;
 
 <http://purl.org/dc/terms/creator> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                    <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date .
-
-
-<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
-                                       <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                       rdfs:comment "Textual description of an incident, risk or FSCA."@en ;
-                                       rdfs:label "description"@en .
 
 
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;

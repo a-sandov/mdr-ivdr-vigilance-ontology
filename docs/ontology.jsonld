@@ -589,7 +589,7 @@
   } ]
 }, {
   "@id" : "http://purl.org/dc/terms/description",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty", "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
   "http://purl.org/dc/elements/1.1/creator" : [ {
     "@value" : "angel.sandoval"
   } ],
@@ -600,9 +600,6 @@
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Textual description of an incident, risk or FSCA."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid1"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -643,16 +640,13 @@
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
   } ],
   "http://purl.org/dc/terms/creator" : [ {
     "@value" : "angel.sandoval"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions."
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@value" : "MDR-IVDR Vigilance Ontology"
@@ -669,6 +663,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
     "@value" : "1.0"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice",
@@ -5277,9 +5274,6 @@
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
   } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."
-  } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2024-02-01"
@@ -5313,6 +5307,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-001"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_002",
@@ -5323,9 +5320,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5364,6 +5358,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-002"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_003",
@@ -5374,9 +5371,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5415,6 +5409,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-003"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_004",
@@ -5425,9 +5422,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5462,6 +5456,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-004"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_005",
@@ -5472,9 +5469,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5513,6 +5507,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-005"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_006",
@@ -5523,9 +5520,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5560,6 +5554,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-006"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_007",
@@ -5570,9 +5567,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5611,6 +5605,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-007"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_008",
@@ -5621,9 +5618,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5662,6 +5656,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-008"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_009",
@@ -5672,9 +5669,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5713,6 +5707,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-009"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_010",
@@ -5723,9 +5720,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5760,6 +5754,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-010"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_011",
@@ -5770,9 +5767,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5807,6 +5801,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-011"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_012",
@@ -5817,9 +5814,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5858,6 +5852,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-012"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_013",
@@ -5868,9 +5865,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5905,6 +5899,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-013"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_014",
@@ -5915,9 +5912,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -5956,6 +5950,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-014"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#FSCA_015",
@@ -5966,9 +5963,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#actionDate" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -6003,6 +5997,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "FSCA-015"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#France",
@@ -6062,9 +6059,6 @@
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
   } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."
-  } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
     "@value" : "true"
@@ -6122,6 +6116,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-001"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_002",
@@ -6132,9 +6129,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6193,6 +6187,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-002"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_003",
@@ -6203,9 +6200,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6264,6 +6258,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-003"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_004",
@@ -6274,9 +6271,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6332,6 +6326,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-004"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_005",
@@ -6342,9 +6339,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6403,6 +6397,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-005"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_006",
@@ -6413,9 +6410,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6464,6 +6458,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-006"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required; patient examination incomplete."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_007",
@@ -6474,9 +6471,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6535,6 +6529,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-007"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_008",
@@ -6545,9 +6542,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6606,6 +6600,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-008"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_009",
@@ -6616,9 +6613,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6677,6 +6671,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-009"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_010",
@@ -6687,9 +6684,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6741,6 +6735,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-010"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_011",
@@ -6751,9 +6748,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6805,6 +6799,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-011"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_012",
@@ -6815,9 +6812,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6869,6 +6863,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-012"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_013",
@@ -6879,9 +6876,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -6930,6 +6924,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-013"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_014",
@@ -6940,9 +6937,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7001,6 +6995,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-014"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_015",
@@ -7011,9 +7008,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7072,6 +7066,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-015"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_016",
@@ -7082,9 +7079,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7143,6 +7137,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-016"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_017",
@@ -7153,9 +7150,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7214,6 +7208,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-017"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_018",
@@ -7224,9 +7221,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7278,6 +7272,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-018"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_019",
@@ -7288,9 +7285,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7346,6 +7340,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-019"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_020",
@@ -7356,9 +7353,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan."
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#correctiveActionTaken" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7414,6 +7408,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "INC-020"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Ireland",
@@ -8151,9 +8148,6 @@
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
   } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Complete loss of electrical function leading to device shutdown"
-  } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice"
   } ],
@@ -8185,6 +8179,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Device failure - electrical"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Complete loss of electrical function leading to device shutdown"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_002",
@@ -8195,9 +8192,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Structural failure of mechanical components under physiological load"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8230,6 +8224,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Device failure - mechanical"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Structural failure of mechanical components under physiological load"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_003",
@@ -8240,9 +8237,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Thrombus formation on device surface causing embolic events"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableActiveDevice"
@@ -8275,6 +8269,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Thrombosis - device-related"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Thrombus formation on device surface causing embolic events"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_004",
@@ -8285,9 +8282,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Mechanical destruction of red blood cells by pump mechanism"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveImplant"
@@ -8320,6 +8314,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Hemolysis - pump-induced"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Mechanical destruction of red blood cells by pump mechanism"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_005",
@@ -8330,9 +8327,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Unintended displacement of implant from intended anatomical position"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8365,6 +8359,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Device migration - implant"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Unintended displacement of implant from intended anatomical position"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_006",
@@ -8375,9 +8372,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Cardiac lead displacement requiring repositioning or replacement"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveImplant"
@@ -8410,6 +8404,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Lead dislodgement"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Cardiac lead displacement requiring repositioning or replacement"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_007",
@@ -8420,9 +8417,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Device-related infection at implantation site or systemic sepsis"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8455,6 +8449,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Infection - device-related"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Device-related infection at implantation site or systemic sepsis"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_008",
@@ -8465,9 +8462,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Bacterial biofilm accumulation on implant surface resistant to antibiotics"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8500,6 +8494,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Biofilm formation"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Bacterial biofilm accumulation on implant surface resistant to antibiotics"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_009",
@@ -8510,9 +8507,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Battery end-of-life earlier than specified, risking therapy interruption"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveImplant"
@@ -8545,6 +8539,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Battery depletion - premature"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Battery end-of-life earlier than specified, risking therapy interruption"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_010",
@@ -8555,9 +8552,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Software bug causing incorrect dosing, alarming, or therapy delivery"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice"
@@ -8590,6 +8584,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Software malfunction"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Software bug causing incorrect dosing, alarming, or therapy delivery"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_011",
@@ -8600,9 +8597,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Unintended ionising radiation exposure exceeding therapeutic dose"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice"
@@ -8635,6 +8629,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Radiation overdose"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Unintended ionising radiation exposure exceeding therapeutic dose"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_012",
@@ -8645,9 +8642,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Metallic implant causing MRI image artifacts compromising diagnostics"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8680,6 +8674,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Metallic artifact - MRI"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Metallic implant causing MRI image artifacts compromising diagnostics"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_013",
@@ -8690,9 +8687,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "External EMI affecting pacemaker/ICD sensing and pacing functions"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveImplant"
@@ -8725,6 +8719,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Electromagnetic interference"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "External EMI affecting pacemaker/ICD sensing and pacing functions"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_014",
@@ -8735,9 +8732,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "IVD test returns positive result in absence of target condition"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InVitroDiagnosticDevice"
@@ -8770,6 +8764,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "False positive result"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "IVD test returns positive result in absence of target condition"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_015",
@@ -8780,9 +8777,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "IVD test fails to detect target condition in affected individual"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InVitroDiagnosticDevice"
@@ -8815,6 +8809,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "False negative result"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "IVD test fails to detect target condition in affected individual"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_016",
@@ -8825,9 +8822,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Reagent reacts with non-target analyte producing incorrect result"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InVitroDiagnosticDevice"
@@ -8860,6 +8854,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Cross-reactivity"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Reagent reacts with non-target analyte producing incorrect result"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_017",
@@ -8870,9 +8867,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Reagent lot contamination leading to systematic diagnostic errors"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#InVitroDiagnosticDevice"
@@ -8905,6 +8899,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Contamination - reagent"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Reagent lot contamination leading to systematic diagnostic errors"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_018",
@@ -8915,9 +8912,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Exploitable software vulnerability enabling unauthorized device access"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice"
@@ -8950,6 +8944,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Cybersecurity vulnerability"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Exploitable software vulnerability enabling unauthorized device access"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_019",
@@ -8960,9 +8957,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Particulate debris from bearing surfaces causing adverse tissue reaction"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -8995,6 +8989,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Wear debris - joint implant"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Particulate debris from bearing surfaces causing adverse tissue reaction"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#RSK_020",
@@ -9005,9 +9002,6 @@
   "http://purl.org/dc/elements/1.1/date" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
     "@value" : "2026-04-13"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "Metallic ion release from corrosion causing local or systemic toxicity"
   } ],
   "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#affectedDeviceType" : [ {
     "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableDevice"
@@ -9040,6 +9034,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Corrosion - metallic implant"
+  } ],
+  "https://schema.org/description" : [ {
+    "@value" : "Metallic ion release from corrosion causing local or systemic toxicity"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Spain",
@@ -9220,6 +9217,15 @@
     "@id" : "_:genid16"
   }, {
     "@id" : "_:genid17"
+  } ]
+}, {
+  "@id" : "https://schema.org/description",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "_:genid1"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://schema.org/email",
