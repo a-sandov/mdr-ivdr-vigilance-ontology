@@ -6,9 +6,16 @@
     "title" : {
       "undefined" : "MDR-IVDR Vigilance Ontology"
     },
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#",
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
     "version" : "1.0",
     "author" : [ "angel.sandoval" ],
+    "description" : {
+      "en" : "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions.",
+      "undefined" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0"
+    },
+    "comments" : {
+      "undefined" : "2026-04-13"
+    },
     "other" : {
       "license" : [ {
         "identifier" : "license",
@@ -32,6 +39,18 @@
         "identifier" : "preferredNamespacePrefix",
         "language" : "undefined",
         "value" : "mdrivdr",
+        "type" : "label"
+      } ],
+      "publisher" : [ {
+        "identifier" : "publisher",
+        "language" : "undefined",
+        "value" : "UOC",
+        "type" : "label"
+      } ],
+      "bibliographicCitation" : [ {
+        "identifier" : "bibliographicCitation",
+        "language" : "en",
+        "value" : "Sandoval, Ängel. MDR-IVDR Vigilance Ontology. v1.0.0. 13 April 2026. Available at: http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
         "type" : "label"
       } ],
       "preferredNamespaceUri" : [ {
@@ -161,7 +180,7 @@
     "id" : "89",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "123",
+    "id" : "125",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "93",
@@ -242,7 +261,7 @@
     "id" : "104",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "125",
+    "id" : "123",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "75",
@@ -563,30 +582,6 @@
         "en" : "INC-008"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_007",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Incident instance for record INC-007 from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "INC_007",
-        "en" : "INC-007"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_018",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -611,7 +606,7 @@
         "en" : "INC-018"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_006",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_007",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
         "date" : [ {
@@ -628,11 +623,11 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-006 from the CSV dataset."
+        "en" : "Incident instance for record INC-007 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_006",
-        "en" : "INC-006"
+        "IRI-based" : "INC_007",
+        "en" : "INC-007"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_017",
@@ -657,6 +652,30 @@
       "labels" : {
         "IRI-based" : "INC_017",
         "en" : "INC-017"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_006",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Incident instance for record INC-006 from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "INC_006",
+        "en" : "INC-006"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_005",
@@ -803,30 +822,6 @@
         "en" : "INC-014"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_002",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Incident instance for record INC-002 from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "INC_002",
-        "en" : "INC-002"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_013",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -851,7 +846,7 @@
         "en" : "INC-013"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_001",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_002",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
         "date" : [ {
@@ -868,11 +863,11 @@
         } ]
       },
       "comment" : {
-        "en" : "Incident instance for record INC-001 from the CSV dataset."
+        "en" : "Incident instance for record INC-002 from the CSV dataset."
       },
       "labels" : {
-        "IRI-based" : "INC_001",
-        "en" : "INC-001"
+        "IRI-based" : "INC_002",
+        "en" : "INC-002"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_012",
@@ -897,6 +892,30 @@
       "labels" : {
         "IRI-based" : "INC_012",
         "en" : "INC-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_001",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Incident instance for record INC-001 from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "INC_001",
+        "en" : "INC-001"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#INC_011",
@@ -1456,30 +1475,6 @@
         "en" : "ClassIIb"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ClassIII",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Risk class value ClassIII."
-      },
-      "labels" : {
-        "IRI-based" : "ClassIII",
-        "en" : "ClassIII"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ClassD",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
       "annotations" : {
@@ -1502,6 +1497,30 @@
       "labels" : {
         "IRI-based" : "ClassD",
         "en" : "ClassD"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ClassIII",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Risk class value ClassIII."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIII",
+        "en" : "ClassIII"
       }
     } ],
     "comment" : {
@@ -2688,30 +2707,6 @@
         "en" : "Swissmedic"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_ANSM",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Competent authority organization identified as Agence nationale de sécurité du médicament (ANSM)."
-      },
-      "labels" : {
-        "IRI-based" : "Authority_ANSM",
-        "en" : "Agence nationale de sécurité du médicament (ANSM)"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_BfArM",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -2734,6 +2729,30 @@
       "labels" : {
         "IRI-based" : "Authority_BfArM",
         "en" : "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_ANSM",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Competent authority organization identified as Agence nationale de sécurité du médicament (ANSM)."
+      },
+      "labels" : {
+        "IRI-based" : "Authority_ANSM",
+        "en" : "Agence nationale de sécurité du médicament (ANSM)"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_RIVM",
@@ -2807,7 +2826,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "123",
+    "id" : "125",
     "label" : {
       "IRI-based" : "string"
     }
@@ -3256,30 +3275,6 @@
         "en" : "BeneVision N1 Patient Monitor"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_023",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Medical device instance for Tivoli II Cochlear Implant from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "DEV_023",
-        "en" : "Tivoli II Cochlear Implant"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_001",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -3302,6 +3297,30 @@
       "labels" : {
         "IRI-based" : "DEV_001",
         "en" : "HeartMate 3 LVAD"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_023",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Medical device instance for Tivoli II Cochlear Implant from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "DEV_023",
+        "en" : "Tivoli II Cochlear Implant"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_002",
@@ -3352,30 +3371,6 @@
         "en" : "Infusion Pump Plum 360"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_003",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Medical device instance for Portico Transcatheter Heart Valve from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "DEV_003",
-        "en" : "Portico Transcatheter Heart Valve"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_025",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -3398,6 +3393,30 @@
       "labels" : {
         "IRI-based" : "DEV_025",
         "en" : "ValveXpert Transcatheter Mitral Valve"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_003",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Medical device instance for Portico Transcatheter Heart Valve from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "DEV_003",
+        "en" : "Portico Transcatheter Heart Valve"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#DEV_004",
@@ -3772,36 +3791,6 @@
         "en" : "France"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Poland",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ],
-        "seeAlso" : [ {
-          "identifier" : "seeAlso",
-          "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/Poland",
-          "type" : "iri"
-        } ]
-      },
-      "comment" : {
-        "en" : "Country individual for Poland."
-      },
-      "labels" : {
-        "IRI-based" : "Poland",
-        "en" : "Poland"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Germany",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -3830,6 +3819,36 @@
       "labels" : {
         "IRI-based" : "Germany",
         "en" : "Germany"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Ireland",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ],
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Ireland",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "en" : "Country individual for Ireland."
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "en" : "Ireland"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Denmark",
@@ -3862,7 +3881,7 @@
         "en" : "Denmark"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Ireland",
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Poland",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
         "date" : [ {
@@ -3880,16 +3899,16 @@
         "seeAlso" : [ {
           "identifier" : "seeAlso",
           "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/Ireland",
+          "value" : "https://dbpedia.org/resource/Poland",
           "type" : "iri"
         } ]
       },
       "comment" : {
-        "en" : "Country individual for Ireland."
+        "en" : "Country individual for Poland."
       },
       "labels" : {
-        "IRI-based" : "Ireland",
-        "en" : "Ireland"
+        "IRI-based" : "Poland",
+        "en" : "Poland"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Italy",
@@ -3952,36 +3971,6 @@
         "en" : "United Kingdom"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Belgium",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ],
-        "seeAlso" : [ {
-          "identifier" : "seeAlso",
-          "language" : "undefined",
-          "value" : "https://dbpedia.org/resource/Belgium",
-          "type" : "iri"
-        } ]
-      },
-      "comment" : {
-        "en" : "Country individual for Belgium."
-      },
-      "labels" : {
-        "IRI-based" : "Belgium",
-        "en" : "Belgium"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Sweden",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -4010,6 +3999,36 @@
       "labels" : {
         "IRI-based" : "Sweden",
         "en" : "Sweden"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Belgium",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ],
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Belgium",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "en" : "Country individual for Belgium."
+      },
+      "labels" : {
+        "IRI-based" : "Belgium",
+        "en" : "Belgium"
       }
     } ],
     "comment" : {
@@ -4160,30 +4179,6 @@
         "en" : "Siemens Healthineers AG"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_002",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Manufacturer instance for Abbott Medical Devices from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "MAN_002",
-        "en" : "Abbott Medical Devices"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_013",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -4206,6 +4201,30 @@
       "labels" : {
         "IRI-based" : "MAN_013",
         "en" : "Nipro Corporation"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_002",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Manufacturer instance for Abbott Medical Devices from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "MAN_002",
+        "en" : "Abbott Medical Devices"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_009",
@@ -4304,30 +4323,6 @@
         "en" : "Boston Scientific Corporation"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_001",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Manufacturer instance for Medtronic plc from the CSV dataset."
-      },
-      "labels" : {
-        "IRI-based" : "MAN_001",
-        "en" : "Medtronic plc"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_012",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
       "annotations" : {
@@ -4350,6 +4345,30 @@
       "labels" : {
         "IRI-based" : "MAN_012",
         "en" : "Drägerwerk AG & Co. KGaA"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_001",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Manufacturer instance for Medtronic plc from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "MAN_001",
+        "en" : "Medtronic plc"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#MAN_011",
@@ -4723,7 +4742,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "125",
+    "id" : "123",
     "label" : {
       "IRI-based" : "string"
     }
@@ -4833,30 +4852,6 @@
         "en" : "ImplantableDevice"
       }
     }, {
-      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableActiveDevice",
-      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-      "annotations" : {
-        "date" : [ {
-          "identifier" : "date",
-          "language" : "undefined",
-          "value" : "2026-04-13",
-          "type" : "label"
-        } ],
-        "creator" : [ {
-          "identifier" : "creator",
-          "language" : "undefined",
-          "value" : "angel.sandoval",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Device type value ImplantableActiveDevice."
-      },
-      "labels" : {
-        "IRI-based" : "ImplantableActiveDevice",
-        "en" : "ImplantableActiveDevice"
-      }
-    }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveImplant",
       "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
       "annotations" : {
@@ -4879,6 +4874,30 @@
       "labels" : {
         "IRI-based" : "ActiveImplant",
         "en" : "ActiveImplant"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ImplantableActiveDevice",
+      "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+      "annotations" : {
+        "date" : [ {
+          "identifier" : "date",
+          "language" : "undefined",
+          "value" : "2026-04-13",
+          "type" : "label"
+        } ],
+        "creator" : [ {
+          "identifier" : "creator",
+          "language" : "undefined",
+          "value" : "angel.sandoval",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Device type value ImplantableActiveDevice."
+      },
+      "labels" : {
+        "IRI-based" : "ImplantableActiveDevice",
+        "en" : "ImplantableActiveDevice"
       }
     }, {
       "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SingleUseDevice",
@@ -5093,11 +5112,11 @@
     "id" : "94",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "78",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "96",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "98",
     "type" : "owl:datatypeProperty"
@@ -6246,34 +6265,6 @@
     "attributes" : [ "datatype", "functional" ],
     "id" : "94"
   }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isAffectedDeviceTypeOf",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "29",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "isAffectedDeviceTypeOf",
-      "en" : "is affected device type of"
-    },
-    "domain" : "77",
-    "comment" : {
-      "en" : "Relates a device type to a risk that affects it."
-    },
-    "attributes" : [ "object" ],
-    "id" : "78"
-  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#detectionDate",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
     "range" : "97",
@@ -6301,6 +6292,34 @@
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "96"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isAffectedDeviceTypeOf",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "29",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "isAffectedDeviceTypeOf",
+      "en" : "is affected device type of"
+    },
+    "domain" : "77",
+    "comment" : {
+      "en" : "Relates a device type to a risk that affects it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "78"
   }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#intendedPurpose",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
@@ -6555,37 +6574,9 @@
     "attributes" : [ "datatype", "functional" ],
     "id" : "120"
   }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#incidentId",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "123",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "incidentId",
-      "en" : "incident ID"
-    },
-    "domain" : "20",
-    "comment" : {
-      "en" : "Identifier of the incident in the source dataset."
-    },
-    "attributes" : [ "datatype", "functional" ],
-    "id" : "122"
-  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#udiDI",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "125",
+    "range" : "123",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -6607,6 +6598,34 @@
     "domain" : "27",
     "comment" : {
       "en" : "Unique Device Identifier - Device Identifier of the medical device."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "122"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#incidentId",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "125",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "incidentId",
+      "en" : "incident ID"
+    },
+    "domain" : "20",
+    "comment" : {
+      "en" : "Identifier of the incident in the source dataset."
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "124"
@@ -7541,34 +7560,6 @@
     "attributes" : [ "datatype", "functional" ],
     "id" : "207"
   }, {
-    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#authorizationNumber",
-    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
-    "range" : "180",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-13",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "angel.sandoval",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "authorizationNumber",
-      "en" : "authorization number"
-    },
-    "domain" : "8",
-    "comment" : {
-      "en" : "Authorization number assigned to a manufacturer."
-    },
-    "attributes" : [ "datatype", "functional" ],
-    "id" : "208"
-  }, {
     "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#isReusable",
     "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
     "range" : "175",
@@ -7593,6 +7584,34 @@
     "domain" : "27",
     "comment" : {
       "en" : "Indicates whether the device is reusable."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "208"
+  }, {
+    "iri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#authorizationNumber",
+    "baseIri" : "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology",
+    "range" : "180",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-13",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "angel.sandoval",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "authorizationNumber",
+      "en" : "authorization number"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Authorization number assigned to a manufacturer."
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "209"

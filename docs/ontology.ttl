@@ -6,15 +6,20 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @base <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> .
 
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> rdf:type owl:Ontology ;
-                                                                   owl:versionIRI <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> ;
-                                                                   <http://purl.org/dc/terms/created> "2026-04-13"^^xsd:date ;
-                                                                   <http://purl.org/dc/terms/creator> "angel.sandoval" ;
-                                                                   <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^xsd:anyURI ;
-                                                                   <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" ;
-                                                                   <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" ;
-                                                                   <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^xsd:anyURI ;
-                                                                   owl:versionInfo "1.0" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> rdf:type owl:Ontology ;
+                                                                  owl:versionIRI <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0> ;
+                                                                  <http://purl.org/dc/terms/bibliographicCitation> "Sandoval, Ängel. MDR-IVDR Vigilance Ontology. v1.0.0. 13 April 2026. Available at: http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology"@en ;
+                                                                  <http://purl.org/dc/terms/created> "2026-04-13"^^xsd:date ;
+                                                                  <http://purl.org/dc/terms/creator> "angel.sandoval" ;
+                                                                  <http://purl.org/dc/terms/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions."@en ,
+                                                                                                         "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0" ;
+                                                                  <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^xsd:anyURI ;
+                                                                  <http://purl.org/dc/terms/publisher> "UOC" ;
+                                                                  <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" ;
+                                                                  <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" ;
+                                                                  <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^xsd:anyURI ;
+                                                                  rdfs:comment "2026-04-13"^^xsd:date ;
+                                                                  owl:versionInfo "1.0" .
 
 #################################################################
 #    Annotation properties
@@ -46,6 +51,10 @@
                                         <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date .
 
 
+###  http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/created
 <http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
 
@@ -55,15 +64,19 @@
 
 
 ###  http://purl.org/dc/terms/description
-<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty ;
-                                       <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
-                                       <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
-                                       rdfs:comment "Textual description of an incident, risk or FSCA."@en ;
-                                       rdfs:label "description"@en .
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+<http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/license
 <http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/title
@@ -88,6 +101,10 @@
 owl:imports rdf:type owl:AnnotationProperty ;
             <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
             <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date .
+
+
+###  http://www.w3.org/2002/07/owl#versionIRI
+owl:versionIRI rdf:type owl:AnnotationProperty .
 
 
 #################################################################
@@ -1206,11 +1223,6 @@ xsd:date rdf:type rdfs:Datatype ;
 #    Individuals
 #################################################################
 
-###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> rdf:type owl:NamedIndividual ;
-                                                                  <https://schema.org/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions." .
-
-
 ###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice
 :ActiveDevice rdf:type owl:NamedIndividual ,
                        :DeviceType ;
@@ -1461,6 +1473,10 @@ xsd:date rdf:type rdfs:Datatype ;
                  <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
                  rdfs:comment "Device type value SingleUseDevice."@en ;
                  rdfs:label "SingleUseDevice"@en .
+
+
+###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#prueba
+:prueba rdf:type owl:NamedIndividual .
 
 
 ###  http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_AFMPS
@@ -3492,6 +3508,12 @@ xsd:date rdf:type rdfs:Datatype ;
 
 <http://purl.org/dc/terms/creator> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
                                    <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date .
+
+
+<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;
+                                       <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^xsd:date ;
+                                       rdfs:comment "Textual description of an incident, risk or FSCA."@en ;
+                                       rdfs:label "description"@en .
 
 
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" ;

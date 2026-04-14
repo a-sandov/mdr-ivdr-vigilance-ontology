@@ -1,12 +1,17 @@
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/created> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/creator> "angel.sandoval" .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/bibliographicCitation> "Sandoval, Ängel. MDR-IVDR Vigilance Ontology. v1.0.0. 13 April 2026. Available at: http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology"@en .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/created> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/creator> "angel.sandoval" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions."@en .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/description> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/publisher> "UOC" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/dc/terms/title> "MDR-IVDR Vigilance Ontology" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdrivdr" .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://www.w3.org/2000/01/rdf-schema#comment> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
 # 
 # 
 # #################################################################
@@ -37,6 +42,9 @@
 <http://purl.org/dc/elements/1.1/title> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
 <http://purl.org/dc/elements/1.1/title> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 # 
+# http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # http://purl.org/dc/terms/created
 <http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
@@ -45,13 +53,15 @@
 # 
 # http://purl.org/dc/terms/description
 <http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
-<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
-<http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#comment> "Textual description of an incident, risk or FSCA."@en .
-<http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
+# 
+# http://purl.org/dc/terms/issued
+<http://purl.org/dc/terms/issued> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/license
 <http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -71,6 +81,9 @@
 <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://www.w3.org/2002/07/owl#imports> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
 <http://www.w3.org/2002/07/owl#imports> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+# 
+# http://www.w3.org/2002/07/owl#versionIRI
+<http://www.w3.org/2002/07/owl#versionIRI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # 
 # 
@@ -1119,10 +1132,6 @@ _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #################################################################
 # 
 # 
-# http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#> <https://schema.org/description> "Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions." .
-# 
 # http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#DeviceType> .
@@ -1346,6 +1355,9 @@ _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SingleUseDevice> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device type value SingleUseDevice."@en .
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "SingleUseDevice"@en .
+# 
+# http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#prueba
+<http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#prueba> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 # 
 # http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_AFMPS
 <http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology-data#Authority_AFMPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -3266,6 +3278,11 @@ _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 <http://purl.org/dc/terms/creator> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
 <http://purl.org/dc/terms/creator> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+# 
+<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
+<http://purl.org/dc/terms/description> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#comment> "Textual description of an incident, risk or FSCA."@en .
+<http://purl.org/dc/terms/description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
 # 
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://purl.org/dc/elements/1.1/creator> "angel.sandoval" .
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://purl.org/dc/elements/1.1/date> "2026-04-13"^^<http://www.w3.org/2001/XMLSchema#date> .

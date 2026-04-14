@@ -12,15 +12,21 @@
      xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:terms="http://purl.org/dc/terms/"
-     xmlns:schema="https://schema.org/">
-    <owl:Ontology rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
-        <owl:versionIRI rdf:resource="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#"/>
+     xmlns:schema="https://schema.org/"
+     xmlns:mdr-ivdr-vigilance-ontology="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0"/>
+        <terms:bibliographicCitation xml:lang="en">Sandoval, Ängel. MDR-IVDR Vigilance Ontology. v1.0.0. 13 April 2026. Available at: http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</terms:created>
         <terms:creator>angel.sandoval</terms:creator>
+        <terms:description xml:lang="en">Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions.</terms:description>
+        <terms:description>http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology/1.0</terms:description>
         <terms:license rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://creativecommons.org/licenses/by/4.0/</terms:license>
+        <terms:publisher>UOC</terms:publisher>
         <terms:title>MDR-IVDR Vigilance Ontology</terms:title>
         <vann:preferredNamespacePrefix>mdrivdr</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#</vann:preferredNamespaceUri>
+        <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</rdfs:comment>
         <owl:versionInfo>1.0</owl:versionInfo>
     </owl:Ontology>
     
@@ -82,6 +88,13 @@
     
 
 
+    <!-- http://purl.org/dc/terms/bibliographicCitation -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
     <!-- http://purl.org/dc/terms/created -->
 
 
@@ -99,12 +112,14 @@
     <!-- http://purl.org/dc/terms/description -->
 
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
-        <dc:creator>angel.sandoval</dc:creator>
-        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
-        <rdfs:comment xml:lang="en">Textual description of an incident, risk or FSCA.</rdfs:comment>
-        <rdfs:label xml:lang="en">description</rdfs:label>
-    </owl:AnnotationProperty>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
     
 
 
@@ -112,6 +127,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
     
 
 
@@ -153,6 +175,13 @@
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
     </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#versionIRI -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionIRI"/>
     
 
 
@@ -1741,15 +1770,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology# -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#">
-        <schema:description>Ontology for representing the domain of post-market vigilance of high-risk medical devices and in vitro diagnostic devices under the MDR and IVDR regulatory framework, including devices, manufacturers, risk classes, incidents and field safety corrective actions.</schema:description>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#ActiveDevice -->
 
 
@@ -2111,6 +2131,13 @@
         <rdfs:comment xml:lang="en">Device type value SingleUseDevice.</rdfs:comment>
         <rdfs:label xml:lang="en">SingleUseDevice</rdfs:label>
     </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#prueba -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asandov/mdr-ivdr-vigilance-ontology#prueba"/>
     
 
 
@@ -4609,6 +4636,12 @@
     <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
         <dc:creator>angel.sandoval</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+        <dc:creator>angel.sandoval</dc:creator>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-13</dc:date>
+        <rdfs:comment xml:lang="en">Textual description of an incident, risk or FSCA.</rdfs:comment>
+        <rdfs:label xml:lang="en">description</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
         <dc:creator>angel.sandoval</dc:creator>
